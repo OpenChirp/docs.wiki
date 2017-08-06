@@ -6,5 +6,5 @@ OpenChirp is a management framework on top of LoRaWAN that provides data context
 <a href="http://www.openchirp.io"><img src="https://github.com/OpenChirp/docs/blob/master/oc-overview.png?raw=true" align="top" height="400" ></a>
 
 
-## Some quick developer links:
-* REST API: https://openchirp.github.io/api_doc/
+## Quick Links:
+* REST API Documentation: https://openchirp.github.io/api_doc/
