@@ -1,0 +1,1 @@
+This page should describe how to add a custom gateway to the OpenChirp network.
