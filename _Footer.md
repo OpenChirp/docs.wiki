@@ -1,1 +1,1 @@
-OpenChirp is a research project started by the [WiseLab](http://wise.ece.cmu.edu) at Carnegie Mellon University.  
+OpenChirp is a research project started by the [WiseLab](http://wise.ece.cmu.edu) at [Carnegie Mellon University](http://www.cmu.edu).  
