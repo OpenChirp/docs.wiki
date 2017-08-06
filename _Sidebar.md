@@ -10,3 +10,4 @@
   * Easy Bits
   * Time Series Storage
   * Event Trigger
+* Compatible Hardware
