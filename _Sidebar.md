@@ -10,4 +10,4 @@
   * [Easybits](Easybits)
   * Time Series Storage
   * Event Trigger
-* [Compatible Hardware](Compatible-Hardware)
+* [Hardware](Hardware)
