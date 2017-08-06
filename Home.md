@@ -4,7 +4,7 @@ OpenChirp is a management framework on top of LoRaWAN that provides data context
 
 ## Quick Links:
 * [REST API](https://openchirp.github.io/api_doc/) Documentation
-* [Overview Presentation](https://github.com/OpenChirp/docs/blob/master/presentations/OpenChirp%20Overview.pdf&raw=true) 
+* [Overview Presentation](https://github.com/OpenChirp/docs/raw/master/presentations/OpenChirp%20Overview.pdf) 
 * [Simple Device](simple-device-tutorial) Tutorial
 * Tutorial for adding a [LoRa Device](LoRa-Device-Tutorial)
 * Tutorial for adding a [LoRa Gateway](LoRa-Gateway-Tutorial) to the network
