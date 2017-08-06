@@ -10,7 +10,7 @@ OpenChirp is a management framework on top of LoRaWAN that provides data context
 * [Time Series Data](time-series-database)
 
 ## Overview
-<a href="http://www.openchirp.io"><img src="https://github.com/OpenChirp/docs/blob/master/oc-overview.png?raw=true" align="top" height="400" ></a>
+<img src="https://github.com/OpenChirp/docs/blob/master/oc-overview.png?raw=true" align="top" height="400" >
 
 The OpenChirp Architecture is split into two main components: a control plane and a data plane. The control plane is exposed through a REST interface and is used to create devices, define their properties, and to manage who or what has access to them.  The data plane uses MQTT to allow access to real-time data streams using a publish subscriber model. Each device created by the control plane has a corresponding MQTT end-point.
 
