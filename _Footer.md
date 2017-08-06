@@ -1,0 +1,1 @@
+OpenChirp is a research project being developed by the [WiseLab](http://wise.ece.cmu.edu) at Carnegie Mellon University.  
