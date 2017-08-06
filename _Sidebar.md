@@ -1,4 +1,4 @@
-OpenChirp
+## OpenChirp
 * [OpenChirp Home](Home)
 * [REST API](https://openchirp.github.io/api_doc/)
 * [Simple Device Tutorial](simple-device-tutorial)
