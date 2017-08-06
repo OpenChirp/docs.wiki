@@ -7,7 +7,7 @@
   * [LoRa Device Tutorial](LoRa-Device-Tutorial) 
   * [LoRa Gateway Tutorial](LoRa-Gateway-Tutorial)
 * Services
-  * Easy Bits
+  * [Easybits](Easybits)
   * Time Series Storage
   * Event Trigger
 * [Compatible Hardware](Compatible-Hardware)
