@@ -1,4 +1,3 @@
-# Welcome to OpenChirp
 <a href="url"><img src="https://raw.githubusercontent.com/OpenChirp/docs/master/openchirp-text.png" align="top" height="100" ></a>
 
 
