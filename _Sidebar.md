@@ -6,3 +6,7 @@
 * LoRaWAN Specific
   * [LoRa Device Tutorial](LoRa-Device-Tutorial) 
   * [LoRa Gateway Tutorial](LoRa-Gateway-Tutorial)
+* Services
+  * Easy Bits
+  * Time Series Storage
+  * Event Trigger
