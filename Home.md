@@ -7,7 +7,7 @@ OpenChirp is a management framework on top of LoRaWAN that provides data context
 * [Simple Device](simple-device-tutorial) Tutorial
 * [LoRa Device](LoRa-Device-Tutorial) Tutorial for adding a LoRa device
 * [LoRa Gateway](LoRa-Gateway-Tutorial) Tutorial for adding a LoRa gateway to the network
-* [Reading Time Series Data](time-series-database)
+* [Time Series Data](time-series-database)
 
 ## Overview
 <a href="http://www.openchirp.io"><img src="https://github.com/OpenChirp/docs/blob/master/oc-overview.png?raw=true" align="top" height="400" ></a>
