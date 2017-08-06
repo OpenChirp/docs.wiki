@@ -2,6 +2,10 @@
 
 OpenChirp is a management framework on top of LoRaWAN that provides data context, storage, visualization, and access control over the web. OpenChirp is currently powering a LoRaWAN Network at Carnegie Mellon University that also spans large portions of the City of Pittsburgh. You can expand the OpenChirp network by using our software to connect your own LoRa base station.
 
+## Quick Links:
+* REST API Documentation: https://openchirp.github.io/api_doc/
+* [Simple Device](simple_device) Tutorial
+
 ## Overview
 <a href="http://www.openchirp.io"><img src="https://github.com/OpenChirp/docs/blob/master/oc-overview.png?raw=true" align="top" height="400" ></a>
 
@@ -20,6 +24,3 @@ TBA
 ### Security
 
 TBA
-
-## Quick Links:
-* REST API Documentation: https://openchirp.github.io/api_doc/
