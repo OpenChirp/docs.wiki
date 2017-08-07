@@ -23,9 +23,8 @@ OpenChirp solves a few key problems in how people use LP-WANs:
 
 ## How Does OpenChirp Accomplish Its Goals?
 
-OpenChirp accomplishes the above goals by providing an infrastructure that sits above the LoRaWAN server with a set of APIs that allow users to register and describe LoRa gateways, devices and data flows.  The system provides _services_ that can be attached to data streams that can perform operations ranging from basic data storage to binary-to-json packing and unpack.  A RESTful interface is used to configure meta-information about devices and set access control privileges that define how other users can interact with data streams.  OpenChirp currently provides a simple way to link user-owned LoRa gateways into the system making it easy to create a LoRa Hotspot in your area.  To facilitate community involvement we are developing a rich set of online tutorials for how to create gateways and clients using commercially available devices.
+OpenChirp accomplishes the above goals by providing an infrastructure that sits above the LoRaWAN server with a set of APIs that allow users to register and describe LoRa gateways, devices and data flows.  The system provides _services_ that can be attached to data streams that can perform operations ranging from basic data storage to binary-to-json packing and unpack.  A RESTful interface is used to configure meta-information about devices and set access control privileges that define how other users can interact with data streams.  OpenChirp currently provides a simple way to link user-owned LoRa gateways into the system making it easy to create a LoRa Hotspot in your area.  To facilitate community involvement we are developing a set of online tutorials for how to create gateways and clients using commercially available devices.
 
-In the background, OpenChirp is fueling research related to how to improve the efficiency and scale of LP-WANs.  By keeping this work open, we hope the community can help us create the blueprints for next-generation IoT platforms that are usable, secure and trustworthy. 
 
 ## Quick Links
 * [REST API](https://openchirp.github.io/api_doc/) Documentation
