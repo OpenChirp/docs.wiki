@@ -3,7 +3,7 @@
 1. [What is OpenChirp?](#What-is-OpenChirp?)
 3. [What Problem Does OpenChirp Solve?](#What-Problem-Does-OpenChirp-Solve?)
 4. [How does OpenChirp Accomplish Its Goals?](#How-Does-OpenChirp-Accomplish-Its-Goals?)
-5. [Quick Links](##Quick-Links)
+5. [Quick Links](##-Quick-Links)
 6. [OpenChirp Overview](##Overview)
 
 ## What is OpenChirp?
