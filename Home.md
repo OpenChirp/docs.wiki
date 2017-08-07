@@ -3,13 +3,13 @@
 1. [What is OpenChirp?](#What-is-OpenChirp?)
 3. [What Problem Does OpenChirp Solve?](#What-Problem-Does-OpenChirp-Solve?)
 4. [How does OpenChirp Accomplish Its Goals?](#How-Does-OpenChirp-Accomplish-Its-Goals?)
-5. [Quick Links](##Quick-Links)
+5. [Quick Links](##Quick)
 6. [OpenChirp Overview](##Overview)
 
 ## What is OpenChirp?
 OpenChirp is a management framework on top of LoRaWAN that provides data context, storage, visualization, and access control over the web. OpenChirp is currently powering a LoRaWAN Network at Carnegie Mellon University that also spans large portions of the City of Pittsburgh. You can expand the OpenChirp network by using our software to connect your own LoRa base station.
 
-##Quick Links
+##Quick
 * [REST API](https://openchirp.github.io/api_doc/) Documentation
 * [Overview Presentation](https://github.com/OpenChirp/docs/raw/master/presentations/OpenChirp%20Overview.pdf) 
 * [Simple Device](simple-device-tutorial) Tutorial
