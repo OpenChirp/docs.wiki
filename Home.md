@@ -4,7 +4,7 @@
 3. [What Problem Does OpenChirp Solve?](#what-problem-does-openchirp-solve)
 4. [How does OpenChirp Accomplish Its Goals?](#how-does-openchirp-accomplish-its-goals)
 5. [Quick Links](#quick-links)
-6. [OpenChirp Overview](##overview)
+6. [OpenChirp Overview](#openchirp-overview)
 
 ## What is OpenChirp?
 OpenChirp is a management framework on top of LoRaWAN that provides data context, storage, visualization, and access control over the web. OpenChirp is currently powering a LoRaWAN Network at Carnegie Mellon University that also spans large portions of the City of Pittsburgh. You can expand the OpenChirp network by using our software to connect your own LoRa base station.
@@ -22,7 +22,7 @@ OpenChirp is a management framework on top of LoRaWAN that provides data context
 * Tutorial for adding a [LoRa Gateway](LoRa-Gateway-Tutorial) to the network
 * [Time Series Data](time-series-database)
 
-## Overview
+## OpenChirp Overview
 <img src="https://github.com/OpenChirp/docs/blob/master/oc-overview.png?raw=true" align="top" height="400" >
 
 The OpenChirp Architecture is split into two main components: a control plane and a data plane. The control plane is exposed through a REST interface and is used to create devices, define their properties, and to manage who or what has access to them.  The data plane uses MQTT to allow access to real-time data streams using a publish subscriber model. Each device created by the control plane has a corresponding MQTT end-point.  The system currently uses OAuth 2 with Google's authorization server. Access Control Lists (ACLs) are uniform across the REST and MQTT frameworks using a common database.  All meta-data is stored using MongoDB and time series data is currently using InfluxDB. 
