@@ -5,6 +5,8 @@
 4. [How does OpenChirp Accomplish Its Goals?](#how-does-openchirp-accomplish-its-goals)
 5. [Quick Links](#quick-links)
 6. [OpenChirp Architecture](#openchirp-architecture)
+6. [Get Started](#get-started)
+
 
 ## What is OpenChirp?
 OpenChirp is a management framework on top of LoRaWAN that provides data context, storage, visualization, and access control over the web. LoRaWAN is an emerging Low-Power Wide-Area Networking (LP-WAN) protocol designed to support battery-operated devices that want to send just a few bytes of data but over long distances.  Devices typically transmit 1-2km in urban spaces and up to 15km in open space. OpenChirp is currently powering a LoRaWAN Network at Carnegie Mellon University that also spans large portions of the City of Pittsburgh. 
@@ -52,5 +54,6 @@ TBA
 
 TBA
 
+## Get Started
 
 Get started by trying the [Simple Device Tutorial](simple-device-tutorial) that you can complete entirely using the web portal.
