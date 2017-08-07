@@ -1,6 +1,6 @@
 <a href="http://www.openchirp.io"><img src="https://raw.githubusercontent.com/OpenChirp/docs/master/openchirp-text.png" align="top" height="100" ></a>
 
-1. [What is OpenChirp?](#What-is-OpenChirp?)
+1. [What is OpenChirp?](#what-is-openchirp?)
 3. [What Problem Does OpenChirp Solve?](#What-Problem-Does-OpenChirp-Solve?)
 4. [How does OpenChirp Accomplish Its Goals?](#How-Does-OpenChirp-Accomplish-Its-Goals?)
 5. [Quick Links](#quick-links)
