@@ -14,11 +14,12 @@ OpenChirp is a management framework on top of LoRaWAN that provides data context
 ## What Problem Does OpenChirp Solve?
 OpenChirp solves a few key problems in how people use LP-WANs:
 
-1. It provides a completely open and free interface to a hosted LoRaWAN server
-2. It converts raw byte-streams into more easily usable JSON with a RESTful interface
+1. It provides an open and free interface to a hosted LoRaWAN server
+2. It translates compressed binary byte-streams into JSON for applications
 3. It provides time series storage for transducer data
-4. It allows users to share data with others
-5. It allows people to connect their own gateways to help grow the network
+4. It allows users to share data streams
+5. It allows users to securely connect their own gateways to help grow the network
+6. It provides a single cohesive representation for multiple field-bus and LPWAN interfaces
 
 
 ## How Does OpenChirp Accomplish Its Goals?
