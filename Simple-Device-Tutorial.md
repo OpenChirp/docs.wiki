@@ -5,10 +5,10 @@ This page will walk you through creating and passing data through your first dev
 2. Create a Device (steps 2-6)
 3. Add Transducers (steps 7-9)
 4. Add Commands (steps 10-13)
-5. Linking Services (steps 14-16)
-6. Execute Commands (step 17)
-7. Visualize Stored Data (steps 18-19)
-8. Generate a Device Token (step 20)
+5. Linking Services (steps 13-15)
+6. Execute Commands (step 16)
+7. Visualize Stored Data (steps 17-18)
+8. Generate a Device Token (step 19)
 
 ## Detailed Steps
 1. Log into OpenChirp using your Google ID
