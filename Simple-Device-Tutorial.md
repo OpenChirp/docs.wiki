@@ -56,57 +56,57 @@ This page will walk you through creating and passing data through your first dev
 
 10. Next click on the "Commands" tab to add commands to your device.  These are short cuts that can be used to launch common actuations.
 
-   <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide09.png" align="top" height="450" >
+    <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide09.png" align="top" height="450" >
 
  
 11. Next click on the "Commands" tab to add commands to your device.  These are short cuts that can be used to launch common actuations.
 
-   <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide09.png" align="top" height="450" >
+    <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide09.png" align="top" height="450" >
  
 
 12. Enter a name for the command along with a value and actuator followed by the "+"
 
-   <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide10.png" align="top" height="450" >
+    <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide10.png" align="top" height="450" >
  
 
 13. Enter a number of other commands as needed.  You will want at least two different values for one actuator to see the value change for this demonstration.
 
-   <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide11.png" align="top" height="450" >
+    <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide11.png" align="top" height="450" >
  
 
 14. Next we need to add a service to store the data.  Services can also do things like link your device or gateway to a LoRa Network.  Click on the "Service" tab and then the "Link Service" button
 
-   <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide12.png" align="top" height="450" >
+    <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide12.png" align="top" height="450" >
  
 
 15. Select the Time Series Database and note that each service shows the permissions needed for your device.
 
-   <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide13.png" align="top" height="450" >
+    <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide13.png" align="top" height="450" >
  
 
 16. You will see the service linked like below
 
-   <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide14.png" align="top" height="450" >
+    <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide14.png" align="top" height="450" >
  
 
 17. Next, go back to the "Commands" tab and run a few commands.  Make sure to wait a few seconds between each click since the events are timestamped at a 1 second granularity by default.  Make sure to run at least one actuator across a variety of levels so that you make a visible change that can be view on a graph.  When running these commands, you can also see the values getting published over MQTT (described in more detail below).
 
-   <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide15.png" align="top" height="450" >
+    <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide15.png" align="top" height="450" >
  
 
 18. Click on the "Visualize" tab and then click and drag around any small part of data.  By default the graph loads the last 24 hours of data.  You can double click on a graph to zoom out.
 
-   <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide18.png" align="top" height="450" >
+    <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide18.png" align="top" height="450" >
  
 
 19. Once zoomed in, you should see a time series of the actuations.
 
-   <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide19.png" align="top" height="450" >
+    <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide19.png" align="top" height="450" >
  
 
 
 20. The "Security" tab has a variety of properties that can be used to control who or what has access to the device.  The "Generate Token" tab will create a Device Token that you can use to access this device end-point (only) over MQTT.  You can also generate a User Token that can access all of your devices over MQTT.
-   <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide20.png" align="top" height="450" >
+    <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide20.png" align="top" height="450" >
  
 
 ## Stand Alone Device
