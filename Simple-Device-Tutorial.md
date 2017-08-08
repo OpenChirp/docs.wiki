@@ -111,5 +111,5 @@ This page will walk you through creating and passing data through your first dev
 2. Access MQTT Feed
 3. Publish/Subscribe from the command line
 
-## Dumping Time Series Data from Command line
+## Export Time Series Data from Command line
 1. curl string with device token
