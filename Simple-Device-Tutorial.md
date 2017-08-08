@@ -30,7 +30,7 @@ This page will walk you through creating and passing data through your first dev
    <img src="https://raw.githubusercontent.com/OpenChirp/docs/master/simple-demo/imgs/Slide03.png" align="top"  >
 
 
-5. Type in a name for your device and click "Add Device"
+5. Type in a name ("coffee machine") for your device and click "Add Device"
 
    <img src="https://raw.githubusercontent.com/OpenChirp/docs/master/simple-demo/imgs/Slide04.png" align="top"  >
 
@@ -40,12 +40,12 @@ This page will walk you through creating and passing data through your first dev
    <img src="https://raw.githubusercontent.com/OpenChirp/docs/master/simple-demo/imgs/Slide05.png" align="top"  >
  
 
-7. Click over to the "Transducer" tab to add a sensor to your device.  Enter a name and units followed by the "+" symbol to add the transducer. 
+7. Click over to the "Transducer" tab to add a sensor to your device.  Enter a name ("temperature") and units ("Celsius") followed by the "+" symbol to add the transducer. 
 
    <img src="https://raw.githubusercontent.com/OpenChirp/docs/master/simple-demo/imgs/Slide06.png" align="top" >
  
 
-8. Next add an actuator by enabling the actuation tab followed by the "+".
+8. Next add an actuator ("temperature set point") by enabling the actuation tab followed by the "+".
 
    <img src="https://raw.githubusercontent.com/OpenChirp/docs/master/simple-demo/imgs/Slide07.png" align="top"  >
 
@@ -61,12 +61,12 @@ This page will walk you through creating and passing data through your first dev
 
  
 
-11. Enter a name for the command along with a value and actuator followed by the "+"
+11. Enter a name ("Hot") for the command along with a value ("86") and actuator followed by the "+"
 
     <img src="https://raw.githubusercontent.com/OpenChirp/docs/master/simple-demo/imgs/Slide10.png" align="top"  >
  
 
-12. Enter a number of other commands as needed.  You will want at least two different values for one actuator to see the value change for this demonstration.
+12. Enter a number of other commands as needed.  You will want at least two different values for one actuator (name="Cold",value="22") to see the value change for this demonstration.
 
     <img src="https://raw.githubusercontent.com/OpenChirp/docs/master/simple-demo/imgs/Slide11.png" align="top"  >
  
