@@ -1,4 +1,4 @@
-This page will walk you through creating and passing data through your first device using the OpenChirp web portal.
+This page will walk you through creating and passing data through your first device using the OpenChirp web portal.  In this example, we create a coffee machine that has a temperature sensor, a temperature set point and a pump for water.  You will see how to create a sensor with associated MQTT end-point, define transducers, define and execute commands and visualize the output.
 
 ## Overview of Steps
 1. Log into OpenChirp using your Google ID
@@ -8,7 +8,7 @@ This page will walk you through creating and passing data through your first dev
 5. Execute Commands
 6. Visualize Stored Data
 
-## Steps
+## Detailed Steps
 1. Log into OpenChirp using your Google ID
 
    <img src="https://github.com/OpenChirp/docs/raw/master/simple-demo/imgs/Slide00.png" align="top" height="400" >
