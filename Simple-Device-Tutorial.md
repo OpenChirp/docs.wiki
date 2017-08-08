@@ -7,7 +7,7 @@ This page will walk you through creating and passing data through your first dev
 4. Add Commands (steps 10-13)
 5. Linking Services (steps 14-16)
 6. Execute Commands (step 17)
-7. Visualize Stored Data (step 18-19)
+7. Visualize Stored Data (steps 18-19)
 8. Generate a Device Token (step 20)
 
 ## Detailed Steps
