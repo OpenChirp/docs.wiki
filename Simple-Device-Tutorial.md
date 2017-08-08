@@ -106,7 +106,7 @@ This page will walk you through creating and passing data through your first dev
     <img src="https://raw.githubusercontent.com/OpenChirp/docs/master/simple-demo/imgs/Slide20.png" align="top"  >
  
 
-## Stand Alone Device
+## PubSub Interface
 1. Generate Device Token
 2. Access MQTT Feed
 3. Publish/Subscribe from the command line
