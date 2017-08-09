@@ -122,10 +122,10 @@ This page will walk you through creating and passing data through your first dev
 curl example for exporting all data from a transducer:
 
 
-curl -u **_user_**:**_user-token_** -G "http:<span></span>//openchirp.andrew.cmu.edu:7000/api/device/**_deviceID_**/transducer/**_transducerID_**"
+curl -u **_ID_**:**_token_** -G "http:<span></span>//openchirp.andrew.cmu.edu:7000/api/device/**_deviceID_**/transducer/**_transducerID_**"
 
 
-where **_user_** is the user ID (someone@gmail.com), **_user-token_** is their user token generated from the profile page, and **_deviceID_** / **_transducerID_** are the associated IDs of the device and transducer.
+where **_ID_** is either a userID or a deviceID (someone@gmail.com), **_token_** is either a user or device token. User tokens can be generated from the profile page, and **_deviceID_** / **_transducerID_** are the associated IDs of the device and transducer.
 
 Just as a reminder, **_transducerID_** can easily be found from a device using:
 
