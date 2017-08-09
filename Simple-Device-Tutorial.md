@@ -130,3 +130,5 @@ where **_ID_** is either a user (someone@gmail.com), device or service ID and **
 Just as a reminder, **_transducerID_** can easily be found from a device using:
 
 curl -u **_user_**:**_user-token_** -G "http:<span></span>//openchirp.andrew.cmu.edu:7000/api/device/**_deviceID_**/transducer/"
+
+You can query at different resolutions and across different time ranges as described here: https://openchirp.github.io/api_doc/#get-values-from-a-transducer
