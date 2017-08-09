@@ -1,6 +1,10 @@
 **TODO: Populate this page with more examples with return values as well...**
 
-You can use the REST interface to request time series data from transducers.  Below is an example for exporting all time series data from a transducer using the command line _curl_ tool:
+You can use the REST interface to request time series data from transducers as described here:
+
+https://openchirp.github.io/api_doc/#get-values-from-a-transducer
+
+Below is an example for exporting all time series data from a transducer using the command line _curl_ tool:
 
 ```text
 curl -u ID:TOKEN -G "http://openchirp.andrew.cmu.edu:7000/api/
@@ -15,5 +19,3 @@ Just as a reminder, **_transducerID_** can easily be found from a device using:
 curl -u ID:TOKEN -G "http://openchirp.andrew.cmu.edu:7000/api/
 device/DEVICE_ID/transducer/"
 ```
-
-You can query at different resolutions and across different time ranges as described here: https://openchirp.github.io/api_doc/#get-values-from-a-transducer
