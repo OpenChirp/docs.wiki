@@ -122,7 +122,7 @@ This page will walk you through creating and passing data through your first dev
 It is quite simple to use the REST interface to request time series data from transducers.  Below is an example for exporting all time series data from a transducer using the command line _curl_ tool:
 
 ```text
-curl -u ID:TOKEN -G "http:<span></span>//openchirp.andrew.cmu.edu:7000/api/
+curl -u ID:TOKEN -G "http://openchirp.andrew.cmu.edu:7000/api/
 device/DEVICE_ID/transducer/TRANSDUCER_ID"
 ```
 
@@ -131,7 +131,7 @@ where **_ID_** is either a user (someone<span></span>@gmail.com), device or serv
 Just as a reminder, **_transducerID_** can easily be found from a device using:
 
 ```text
-curl -u ID:TOKEN -G "http:<span></span>//openchirp.andrew.cmu.edu:7000/api/
+curl -u ID:TOKEN -G "http://openchirp.andrew.cmu.edu:7000/api/
 device/DEVICE_ID/transducer/"
 ```
 
