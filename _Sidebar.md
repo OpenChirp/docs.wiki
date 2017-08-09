@@ -2,6 +2,7 @@
 
 * [REST API](https://openchirp.github.io/api_doc/)
 * [Simple Device Tutorial](simple-device-tutorial)
+* [PubSub Overview](pubsub-overview)
 * [Time Series Data](time-series-database)
 * LoRaWAN Specific
   * [LoRa Device Tutorial](LoRa-Device-Tutorial) 
