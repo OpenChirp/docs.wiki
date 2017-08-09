@@ -125,7 +125,7 @@ It is quite simple to use the REST interface to request time series data from tr
 curl -u **_ID_**:**_token_** -G "http:<span></span>//openchirp.andrew.cmu.edu:7000/api/device/**_deviceID_**/transducer/**_transducerID_**"
 
 
-where **_ID_** is either a user (someone@gmail.com), device or service ID and **_token_** is the associated token. User tokens can be generated from the profile page and device tokens from the device's security tab.  **_deviceID_** / **_transducerID_** are the IDs of the target device and transducer.
+where **_ID_** is either a user (someone<span></span>@gmail.com), device or service ID and **_token_** is the associated token. User tokens can be generated from the profile page and device tokens from the device's security tab.  **_deviceID_** / **_transducerID_** are the IDs of the target device and transducer.
 
 Just as a reminder, **_transducerID_** can easily be found from a device using:
 
