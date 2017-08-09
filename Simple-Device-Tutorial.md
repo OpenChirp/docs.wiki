@@ -119,7 +119,7 @@ This page will walk you through creating and passing data through your first dev
 
 ## Export Time Series Data from Command line
 
-It is quite simple to use the REST interface to request time series data from transducers.  Below is an example for exporting all time series data from a transducer using the command line _curl_ tool:
+You can use the REST interface to request time series data from transducers.  Below is an example for exporting all time series data from a transducer using the command line _curl_ tool:
 
 ```text
 curl -u ID:TOKEN -G "http://openchirp.andrew.cmu.edu:7000/api/
