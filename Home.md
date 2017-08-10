@@ -58,3 +58,7 @@ TBA
 ## Get Started
 
 Get started by trying the [Simple Device Tutorial](simple-device-tutorial) that you can complete entirely using the web portal.
+
+## Questions?
+
+Post on our Forum: http://community.openchirp.io
