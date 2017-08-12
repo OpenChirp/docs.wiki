@@ -36,6 +36,15 @@ OpenChirp accomplishes the above goals by providing an infrastructure that sits 
 * [PubSub Overview](pubsub-overview)
 * [Time Series Data](time-series-database)
 
+## Get Started
+
+Get started by trying the [Simple Device Tutorial](simple-device-tutorial) that you can complete entirely using the web portal.
+
+## Getting Help
+
+Post on our Forum: http://community.openchirp.io
+
+
 ## OpenChirp Architecture
 <img src="https://github.com/OpenChirp/docs/blob/master/oc-overview.png?raw=true" align="top" height="400" >
 
@@ -54,11 +63,3 @@ TBA
 ### Security
 
 TBA
-
-## Get Started
-
-Get started by trying the [Simple Device Tutorial](simple-device-tutorial) that you can complete entirely using the web portal.
-
-## Getting Help
-
-Post on our Forum: http://community.openchirp.io
