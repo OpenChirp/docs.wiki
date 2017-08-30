@@ -1,1 +1,3 @@
-This page should describe how to add a custom gateway to the OpenChirp network.
+## Install the LoRa Packet Forwarder
+
+## Configure the LoRa Gateway Bridge
