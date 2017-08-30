@@ -9,6 +9,8 @@ Confirm that the service is running (`systemctl status lora-gateway-pf`)
 
 ## Install the LoRa Gateway Bridge
 Download the latest release of the precompiled LoRa Gateway Bridge installer (`lora-gateway-bridge_x.x.x_armhf.deb`) from the [loraserver.io website](https://docs.loraserver.io/lora-gateway-bridge/overview/downloads/). Install the package (`sudo dpkg -i lora-gateway-bridge_x.x.x_armhf.deb`)
-Configure the gateway bridge service before starting the service at `/etc/default/lora-gateway-bridge`.
+Configure the gateway bridge service before starting the service `/etc/default/lora-gateway-bridge`.
+Start the service and confirm that it is running properly (`sudo systemctl start lora-gateway-bridge; sudo systemctl status lora-gateway-bridge`)
 
 ## Other configurations
+### TLS
