@@ -1,9 +1,9 @@
 # (In Construction)
 
-This tutorial will show you how to add a LoRa Gateway using a MultiTech Conduit and a LoRa accessory board (`MTAC-LORA`).
+This tutorial will show you how to add a LoRa Gateway using a MultiTech Conduit (`MTCDT`) and a LoRa accessory board (`MTAC-LORA`).
 
 ## Install the latest version of mlinux Operating System
-For more details visit [Multitech Tutorials](http://www.multitech.net/developer/software/mlinux/getting-started-with-conduit-mlinux/)
+Visit [Flashing mLinux Firmware](http://www.multitech.net/developer/software/mlinux/using-mlinux/flashing-mlinux-firmware-for-conduit/) for a detailed process on how to update your MultiTech Conduit to the most recent version. For this consider the pre-built images in the (Download Section)[http://www.multitech.net/developer/downloads/] for your specific Hardware (`MTCDT`).
  
 ## Install/Update the LoRa Packet Forwarder
 
