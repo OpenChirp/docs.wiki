@@ -10,7 +10,7 @@
   * [LoRa Gateway Tutorial](LoRa-Gateway-Tutorial)
     * [RHF0M301](RHF0M301)
     * [RAK831](RAK831)
-    * [Multitech Conduit](Cultitech-Conduit)
+    * [Multitech Conduit](Multitech-Conduit)
 * [Services](Services)
   * [Easybits](Easybits)
   * Time Series Storage
