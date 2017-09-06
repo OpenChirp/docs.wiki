@@ -5,7 +5,7 @@ This tutorial will show you how to add a LoRa Gateway using a MultiTech Conduit 
 ## Prepare the Hardware
 Before inserting the LoRa mCard the Operating System and software should be updated.
 
-## Install the latest version of mlinux Operating System
+## Install the latest version of mLinux Operating System
 Visit [Flashing mLinux Firmware](http://www.multitech.net/developer/software/mlinux/using-mlinux/flashing-mlinux-firmware-for-conduit/) for a detailed process on how to update your MultiTech Conduit to the most recent version. For this consider the pre-built images in the [Download Section](http://www.multitech.net/developer/downloads/) for your specific Hardware (`MTCDT`).
 Verify that the LoRa mCard was detected using the command: `mts-io-sysfs show lora/hw-version`
 
