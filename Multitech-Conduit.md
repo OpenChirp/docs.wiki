@@ -1,5 +1,3 @@
-# (Under Construction)
-
 This tutorial will show you how to add a LoRa Gateway using a MultiTech Conduit (`MTCDT`) and a LoRa accessory board (`MTAC-LORA`).
 
 ## Prepare the Hardware
