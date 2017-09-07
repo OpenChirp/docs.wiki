@@ -20,7 +20,7 @@ After determining the HW of the LoRa mCard (`mts-io-sysfs show lora/hw-version`)
     # Get the device Device_ID from the lora EUI
     mts-io-sysfs show lora/eui | sed -e 's/://g'
   
-    # Configure the local_conf.json file to localhost and port 1700
+    # Configure the /opt/lora/local_conf.json file as follows
     {
      "gateway_conf": {
         "gateway_ID": "<WILL-BE-REPLACED-WITH-LORA-EUI>",
