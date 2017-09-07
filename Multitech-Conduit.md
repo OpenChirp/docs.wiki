@@ -7,6 +7,28 @@ Before inserting the LoRa mCard the Operating System and software should be upda
 Visit [Flashing mLinux Firmware](http://www.multitech.net/developer/software/mlinux/using-mlinux/flashing-mlinux-firmware-for-conduit/) for a detailed process on how to update your MultiTech Conduit to the most recent version. For this consider the pre-built images in the [Download Section](http://www.multitech.net/developer/downloads/) for your specific Hardware (`MTCDT`).
 After updating the OS and PF shutdown the device and inser the mCard. Verify that the LoRa mCard was detected using the command: `mts-io-sysfs show lora/hw-version`
 
+    # Setting the Time Zone, Date, and Time
+    ln -fs /usr/share/zoneinfo/America/New_York /etc/localtime
+    
+    # Add local ntp servers to /etc/ntp.conf and restart the service
+    #
+    server new-parsley.srv.cs.cmu.edu  iburst
+    server new-sage.srv.cs.cmu.edu     iburst
+    server new-rosemary.srv.cs.cmu.edu iburst
+    server coriander.srv.cs.cmu.edu    iburst
+    server fennel.srv.cs.cmu.edu       iburst
+    server paprika.srv.cs.cmu.edu      iburst
+    
+    # Restart the service
+    /etc/init.d/ntpd restart
+
+    # Check if they are used and if the time is right
+    ntpq -pn
+    date
+
+    # Update the hardware clock
+    hwclock -u -w
+
 ## Packet Forwarder Configuration
 After determining the HW of the LoRa mCard (`mts-io-sysfs show lora/hw-version`) the correspondent configuration file should be copied to the working directory and the lora-packet-forwarder started. Check the following link for [configuration examples](http://www.multitech.net/developer/software/lora/conduit-mlinux-convert-to-basic-packet-forwarder/).
 
@@ -36,6 +58,10 @@ After determining the HW of the LoRa mCard (`mts-io-sysfs show lora/hw-version`)
     # Edit /etc/default/lora-packet-forwarder:
     ENABLED = "yes"
     
+    # Enable logging (/etc/init.d/lora-packet-forwarder)
+    # change "exec $pkt_fwd" to "exec $pkt_fwd > $pkt_fwd_log 2>&1" on line 126
+
+
     # Start packet forwarder using this command
     /etc/init.d/lora-packet-forwarder start
 
