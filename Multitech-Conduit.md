@@ -64,6 +64,17 @@ Download the latest release of the precompiled LoRa Gateway Bridge Binary (`lora
     # Check process log in /var/log/*
 
 ## Other Configurations
+    # Configure Logrotate to delete old lora-gateway-bridge logs
+    # nano /etc/logrotate.d/lora-gateway-bridge.conf
+    /var/log/lora-gateway-bridge.log {
+        size 512k
+        rotate 4
+        compress
+        copytruncate
+        missingok
+    }
+   
+
     # Stop and remove unused Services
     /etc/init.d/mosquitto stop
     update-rc.d -f mosquitto remove
