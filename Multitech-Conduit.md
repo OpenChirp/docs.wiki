@@ -65,14 +65,13 @@ Download the latest release of the precompiled LoRa Gateway Bridge Binary (`lora
 
 ## Other Configurations
     # Configure Logrotate to delete old lora-gateway-bridge logs
-    # nano /etc/logrotate.d/lora-gateway-bridge.conf
-    /var/log/lora-gateway-bridge.log {
+    echo "/var/log/lora-gateway-bridge.log {
         size 512k
         rotate 4
         compress
         copytruncate
         missingok
-    }
+    }" > /etc/logrotate.d/lora-gateway-bridge.conf
    
 
     # Stop and remove unused Services
