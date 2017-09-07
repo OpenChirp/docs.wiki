@@ -56,6 +56,7 @@ Download the latest release of the precompiled LoRa Gateway Bridge Binary (`lora
     nano /etc/init.d/lora-gateway-bridge
     chmod +x /etc/init.d/lora-gateway-bridge
     update-rc.d lora-gateway-bridge defaults
+    /etc/init.d/lora-gateway-bridge start
 
     # Check if the process is running
     ps -faux | grep /var/run/lora
