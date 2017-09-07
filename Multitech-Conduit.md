@@ -55,7 +55,8 @@ Download the latest release of the precompiled LoRa Gateway Bridge Binary (`lora
     update-rc.d lora-gateway-bridge defaults
     /etc/init.d/lora-gateway-bridge start
 
-    # If error occurs verify if the init file was correctly copied, 'newline symbols' may have been introduced
+    # If error occurs verify if the init file was correctly copied,
+    # 'newline symbols' may have been introduced
 
     # Check if the process is running
     ps -faux | grep lora
