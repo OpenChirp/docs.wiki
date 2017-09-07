@@ -5,7 +5,7 @@ Before inserting the LoRa mCard the Operating System and software should be upda
 
 ## Install the latest version of mLinux Operating System
 Visit [Flashing mLinux Firmware](http://www.multitech.net/developer/software/mlinux/using-mlinux/flashing-mlinux-firmware-for-conduit/) for a detailed process on how to update your MultiTech Conduit to the most recent version. For this consider the pre-built images in the [Download Section](http://www.multitech.net/developer/downloads/) for your specific Hardware (`MTCDT`).
-Verify that the LoRa mCard was detected using the command: `mts-io-sysfs show lora/hw-version`
+After updating the OS and PF shutdown the device and inser the mCard. Verify that the LoRa mCard was detected using the command: `mts-io-sysfs show lora/hw-version`
 
 ## Packet Forwarder Configuration
 After determining the HW of the LoRa mCard (`mts-io-sysfs show lora/hw-version`) the correspondent configuration file should be copied to the working directory and the lora-packet-forwarder started. Check the following link for [configuration examples](http://www.multitech.net/developer/software/lora/conduit-mlinux-convert-to-basic-packet-forwarder/).
