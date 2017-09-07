@@ -47,14 +47,15 @@ After determining the HW of the LoRa mCard (`mts-io-sysfs show lora/hw-version`)
 Download the latest release of the precompiled LoRa Gateway Bridge Binary (`lora-gateway-bridge_x.x.x_linux_arm.tar.gz`) from the [loraserver.io website](https://docs.loraserver.io/lora-gateway-bridge/overview/downloads/) into the `/opt/lora/` folder. Decompress it (`tar -xf lora-gateway-bridge_*_linux_arm.tar.gz`) and delete the compressed file. Configuration [examples](https://gist.github.com/ABalanuta/cb11dab8af0056a6d9225e8d69a2b993).
     
     # Create and complete the default configuration file
-    nano /var/config/lora/lora-gateway-bridge.conf
-    chmod 640 /var/config/lora/lora-gateway-bridge.conf
+    nano /etc/default/lora-gateway-bridge
 
     # Create init file and enable boot at startup
     nano /etc/init.d/lora-gateway-bridge
     chmod +x /etc/init.d/lora-gateway-bridge
     update-rc.d lora-gateway-bridge defaults
     /etc/init.d/lora-gateway-bridge start
+
+    # If error occurs verify if the init file was correctly copied, 'newline symbols' may have been introduced
 
     # Check if the process is running
     ps -faux | grep lora
