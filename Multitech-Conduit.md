@@ -42,7 +42,7 @@ After determining the HW of the LoRa mCard (`mts-io-sysfs show lora/hw-version`)
     /etc/init.d/lora-packet-forwarder start
 
     # Check if the process is running
-    ps -faux | grep /var/run/lora
+    ps -faux | grep lora
 
 
 ## Install the LoRa Gateway Bridge
@@ -59,7 +59,9 @@ Download the latest release of the precompiled LoRa Gateway Bridge Binary (`lora
     /etc/init.d/lora-gateway-bridge start
 
     # Check if the process is running
-    ps -faux | grep /var/run/lora
+    ps -faux | grep lora
+
+    # Check process log in /var/log/*
 
 ## Other Configurations
     # Stop and remove unused Service
