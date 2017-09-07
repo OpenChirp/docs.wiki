@@ -22,7 +22,7 @@ After updating the OS and PF shutdown the device and inser the mCard. Verify tha
     # Restart the service
     /etc/init.d/ntpd restart
 
-    # Check if they are used and if the time is right
+    # Check if the servers are used and if the time has been adjusted 
     ntpq -pn
     date
 
