@@ -18,10 +18,14 @@ After determining the HW of the LoRa mCard (`mts-io-sysfs show lora/hw-version`)
     # Copy the configuration file (in our case the MTAC-LORA-1.5 and US915 Region) 
     wget <link to text file> -O /var/config/lora/global_conf.json
     cp /opt/lora/local_conf.json /var/config/lora/
-
+   
+    # Get the device Device_ID from the lora EUI
+    mts-io-sysfs show lora/eui | sed -e 's/://g'
+  
     # Configure the local_conf.json file to localhost and port 1700
     {
      "gateway_conf": {
+        "gateway_ID": "<WILL-BE-REPLACED-WITH-LORA-EUI>",
         "server_address": "localhost",
         "serv_port_up": 1700,
         "serv_port_down": 1700
@@ -43,13 +47,9 @@ After determining the HW of the LoRa mCard (`mts-io-sysfs show lora/hw-version`)
 
 ## Install the LoRa Gateway Bridge
 Download the latest release of the precompiled LoRa Gateway Bridge Binary (`lora-gateway-bridge_x.x.x_linux_arm.tar.gz`) from the [loraserver.io website](https://docs.loraserver.io/lora-gateway-bridge/overview/downloads/) into the `/opt/lora/` folder. Decompress it (`tar -xf lora-gateway-bridge_*_linux_arm.tar.gz`) and delete the compressed file. Configuration [examples](https://gist.github.com/ABalanuta/cb11dab8af0056a6d9225e8d69a2b993).
-
-    # Create new user
-    useradd --system -U -M gatewaybridge -d /bin/false
     
     # Create and complete the default configuration file
     nano /var/config/lora/lora-gateway-bridge.conf
-    chown gatewaybridge:gatewaybridge /var/config/lora/lora-gateway-bridge.conf
     chmod 640 /var/config/lora/lora-gateway-bridge.conf
 
     # Create init file and enable boot at startup
@@ -57,9 +57,10 @@ Download the latest release of the precompiled LoRa Gateway Bridge Binary (`lora
     chmod +x /etc/init.d/lora-gateway-bridge
     update-rc.d lora-gateway-bridge defaults
 
-## Other Configurations
-   # Stop and remove unused Service
-   /etc/init.d/mosquitto stop
-   update-rc.d -f mosquitto remove
+    # Check if the process is running
+    ps -faux | grep /var/run/lora
 
-After starting the service a new `gateway_ID` is generated based on the Ethernet MAC address. It is stored in the local configuration file (`/etc/lora-gateway-pf/local_conf.json`). Remember it for future use.
+## Other Configurations
+    # Stop and remove unused Service
+    /etc/init.d/mosquitto stop
+    update-rc.d -f mosquitto remove
