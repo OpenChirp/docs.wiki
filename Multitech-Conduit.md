@@ -64,6 +64,6 @@ Download the latest release of the precompiled LoRa Gateway Bridge Binary (`lora
     # Check process log in /var/log/*
 
 ## Other Configurations
-    # Stop and remove unused Service
+    # Stop and remove unused Services
     /etc/init.d/mosquitto stop
     update-rc.d -f mosquitto remove
