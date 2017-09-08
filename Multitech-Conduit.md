@@ -7,6 +7,7 @@ Before inserting the LoRa mCard the Operating System and software should be upda
 Visit [Flashing mLinux Firmware](http://www.multitech.net/developer/software/mlinux/using-mlinux/flashing-mlinux-firmware-for-conduit/) for a detailed process on how to update your MultiTech Conduit to the most recent version. For this consider the pre-built images in the [Download Section](http://www.multitech.net/developer/downloads/) for your specific Hardware (`MTCDT`).
 After updating the OS and PF shutdown the device and inser the mCard. Verify that the LoRa mCard was detected using the command: `mts-io-sysfs show lora/hw-version`
 
+## Adjusting the Clock 
     # Setting the Time Zone, Date, and Time
     ln -fs /usr/share/zoneinfo/America/New_York /etc/localtime
     
