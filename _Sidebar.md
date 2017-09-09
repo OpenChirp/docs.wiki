@@ -13,6 +13,7 @@
     * [Multitech Conduit](Multitech-Conduit)
 * [Services](Services)
   * [Easybits](Easybits)
+  * [Byte Translator](ByteTranslator)
   * Time Series Storage
   * Event Trigger
 * [Hardware](Hardware)
