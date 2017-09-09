@@ -16,4 +16,5 @@
   * [Byte Translator](ByteTranslator)
   * Time Series Storage
   * Event Trigger
+  * [Creating Service](ServicesDevelopment)
 * [Hardware](Hardware)
