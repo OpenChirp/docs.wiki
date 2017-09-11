@@ -13,6 +13,10 @@ After updating the OS and PF shutdown the device and inser the mCard. Verify tha
     
     # Add local ntp servers to /etc/ntp.conf and restart the service
     #
+    server 0.debian.pool.ntp.org iburst
+    server 1.debian.pool.ntp.org iburst
+    server 2.debian.pool.ntp.org iburst
+    server 3.debian.pool.ntp.org iburst
     server new-parsley.srv.cs.cmu.edu  iburst
     server new-sage.srv.cs.cmu.edu     iburst
     server new-rosemary.srv.cs.cmu.edu iburst
