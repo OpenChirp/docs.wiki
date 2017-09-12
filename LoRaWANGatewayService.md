@@ -1,9 +1,9 @@
-# Example Invocation
+# Command Line Invocation
 ```
 lora-gateway-bridge --mqtt-server "tls://openchirp.andrew.cmu.edu:1883" --mqtt-prefix "<openchirp_device_endpoint>" --mqtt-username "<openchirp_device_id>" --mqtt-password "<openchirp_device_token>"
 ```
 
-# Systemd Environment Arguments
+# Systemd Environment Variables
 `lora-gateway-bridge.env`:
 ```
 # Configures the LoRa Gateway Bridge
