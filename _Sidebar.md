@@ -16,6 +16,6 @@
   * [Byte Translator](ByteTranslator)
   * Time Series Storage
   * Event Trigger
-  * [LoRaWAN Gateway] (LoRaWANGatewayService)
+  * [LoRaWAN Gateway](LoRaWANGatewayService)
   * [Custom Service](ServicesDevelopment)
 * [Hardware](Hardware)
