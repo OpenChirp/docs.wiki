@@ -11,6 +11,7 @@
     * [RHF0M301](RHF0M301)
     * [RAK831](RAK831)
     * [Multitech Conduit](Multitech-Conduit)
+* [Create Devices](Devices)
 * [Services](Services)
   * [Easybits](Easybits)
   * [Byte Translator](ByteTranslator)
