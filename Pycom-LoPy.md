@@ -5,7 +5,7 @@ This page describes how to setup and install a [pycom LoPy](https://pycom.io/pro
 ![LoPy Image](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy.jpg)
 
 
-1. Download the pycom software from [pycom's website ](https://docs.pycom.io/chapter/gettingstarted/installation/firmwaretool.html) (you should update the LoPy firmware first)
+1. Download the pycom software from [pycom's website ](https://docs.pycom.io/chapter/gettingstarted/installation/firmwaretool.html) to update the LoPy firmware (optional)
 2. Install ATOM as described in the [LoPy Install Instructions](https://docs.pycom.io/chapter/gettingstarted/installation/pymakr.html)
 
 
