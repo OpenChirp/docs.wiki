@@ -1,3 +1,5 @@
+It is easy to add your own gateway that can locally service your devices and help extend the network.  The more gateways people install the larger and our network becomes.  The gateways can also coordinate with each other to significantly reduce the energy used by clients when transmitting.
+
 ## Tested Platforms
 
 We have successfully tested and integrated the following gateways with OpenChirp that we can recommend for anyone who wants to add their own gateway.  These are all currently based on the semtech AP2 design.
