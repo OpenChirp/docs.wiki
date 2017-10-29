@@ -2,6 +2,12 @@ Devices are sensors or actuators that you want to connect to OpenChirp.  Most of
 
 When a create a device, OpenChirp gives you an `MQTT Endpoint` that can be used to address your device.  The endpoint also contains your `DeviceID` which is the last numerical part of the endpoint and often used as a user name for your device when connecting. You can also generate at `Device Token` that is used as the corresponding password for your device. 
 
+Here are some common devices that work with OpenChirp:
+
+ * [LoRaBUG](LoRaBUG)
+ * [PyCom LoPy](Pycom-LoPy)
+ * [MultiTech Mdot](Mdot)
+
 # Create an OpenChirp Device
 1. Log into OpenChirp using your Google ID
 
