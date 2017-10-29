@@ -9,7 +9,7 @@ This page describes how to setup and install a [pycom LoPy](https://pycom.io/pro
 2. Install ATOM as described in the [LoPy Install Instructions](https://docs.pycom.io/chapter/gettingstarted/installation/pymakr.html)
 
 
-Todo:
+Under Construction, Todo:
 1. Push LoPy demo program (sends a counter and sets an LED based on incoming data)
 2. Show how to pair it with the device (appEUI and key don't matter, DevID comes from LoPy)
 3. Show demo with ByteTranslator
