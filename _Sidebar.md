@@ -4,6 +4,7 @@
 * [Simple Device Tutorial](simple-device-tutorial)
 * [PubSub Overview](pubsub-overview)
 * [Time Series Data](time-series-database)
+* [Device Tutorial](Devices)
 * LoRaWAN Specific
   * [LoRa Device Tutorial](LoRa-Device-Tutorial) 
     * [LoRaBUG](LoRaBUG)
