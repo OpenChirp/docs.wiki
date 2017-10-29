@@ -12,6 +12,7 @@
     * [RAK831](RAK831)
     * [Multitech Conduit](Multitech-Conduit)
 * [Devices](Devices)
+  * [PyCom LoPy](Pycom-LoPy)
 * [Services](Services)
   * [Easybits](Easybits)
   * [Byte Translator](ByteTranslator)
