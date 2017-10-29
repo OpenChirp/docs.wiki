@@ -1,3 +1,7 @@
+Devices are sensors or actuators that you want to connect to OpenChirp.  Most of OpenChirp was designed around connecting LP-WAN devices, but it is also possible to create any sort of IP connected device that can communicate using either REST or MQTT.  When you create a device, you need to define a set of attributes like properties, transducers, commands and services within the OpenChirp framework that help you link raw values with actual human readable sensor streams. 
+
+When a create a device, OpenChirp gives you an `MQTT Endpoint` that can be used to address your device.  The endpoint also contains your `DeviceID` which is the last numerical part of the endpoint and often used as a user name for your device when connecting. You can also generate at `Device Token` that is used as the corresponding password for your device. 
+
 # Create an OpenChirp Device
 1. Log into OpenChirp using your Google ID
 
