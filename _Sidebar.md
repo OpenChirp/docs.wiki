@@ -7,12 +7,11 @@
 * LoRaWAN Specific
   * [LoRa Device Tutorial](LoRa-Device-Tutorial) 
     * [LoRaBUG](LoRaBUG)
+    * [PyCom LoPy](Pycom-LoPy)
   * [LoRa Gateway Tutorial](LoRa-Gateway-Tutorial)
     * [RHF0M301](RHF0M301)
     * [RAK831](RAK831)
     * [Multitech Conduit](Multitech-Conduit)
-* [Devices](Devices)
-  * [PyCom LoPy](Pycom-LoPy)
 * [Services](Services)
   * [Easybits](Easybits)
   * [Byte Translator](ByteTranslator)
