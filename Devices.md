@@ -43,6 +43,6 @@ When a create a device, OpenChirp gives you an `MQTT Endpoint` that can be used 
   
    <img src="https://raw.githubusercontent.com/OpenChirp/docs/master/device-tutorial/security-tab-generated.png" align="top"  >
 
-Remember that your user name when connecting is the DeviceID that can be found as part of your endpoint:
+Remember that your Device's "user name" when connecting is the DeviceID that can be found as part of your endpoint:
 
 ![Device ID](https://github.com/OpenChirp/docs/blob/master/device-tutorial/device-id.png)
