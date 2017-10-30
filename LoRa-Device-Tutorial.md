@@ -1,8 +1,9 @@
-When setting up a LoRa client device, you need to do four main steps:
-1. Create a description for the device in OpenChirp
-2. Setup the firmware on the device and get the LoRa `DevID`
+When setting up a LoRa client device, you need to do five main steps:
+1. Create a description for the device in OpenChirp (described in [Device Tutorial](Devices))
+2. Setup the firmware on the specific device and get the LoRa `DevID` (specific to device, see below)
 3. Add the LoraWAN service in OpenChirp and input the `DevID`
-4. Add a decoder service (EasyBits or ByteTranslator) and a TimeSeries datastore
+4. Add a decoder service ([Byte Translator](ByteTranslator) or [Easybits](Easybits))
+5. Add a TimeSeries datastore service
 
 Here are some common devices that work with OpenChirp:
  * [PyCom LoPy](Pycom-LoPy)
