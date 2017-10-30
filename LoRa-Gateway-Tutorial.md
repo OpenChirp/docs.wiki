@@ -4,6 +4,6 @@ It is easy to add your own gateway that can locally service your devices and hel
 
 We have successfully tested and integrated the following gateways with OpenChirp that we can recommend for anyone who wants to add their own gateway.  
 
-* [RHF0M301](RHF0M301) used with RPI3
 * [RAK831](RAK831) used with RPI3
+* [RHF0M301](RHF0M301) used with RPI3
 * [Multitech Conduit](Multitech-Conduit) has its own MCU
