@@ -5,7 +5,7 @@ When setting up a LoRa client device, you need to do five main steps:
 4. Add a decoder service ([Byte Translator](ByteTranslator) or [Easybits](Easybits))
 5. Add a TimeSeries datastore service
 
-Here are some common devices that work with OpenChirp:
+For Step 2, here are some common devices that work with OpenChirp:
  * [PyCom LoPy](Pycom-LoPy)
  * [LoRaBUG](LoRaBUG)
  * [MultiTech Mdot](Mdot)
