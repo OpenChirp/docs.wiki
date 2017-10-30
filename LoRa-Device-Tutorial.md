@@ -5,6 +5,8 @@ When setting up a LoRa client device, you need to do five main steps:
 4. Add a TimeSeries datastore service
 5. Add a decoder service ([Byte Translator](ByteTranslator) or [Easybits](Easybits))
 
+It is worth noting that for commonly used devices, this can all be captured in a `Device Template`.  Then the only values that need to be updated are the `DevID`, `AppEUI` and `AppKey` in the LoRaWan Service.
+
 ### Step 1: Load firmware onto your device
 
 The most important aspect of the firmware on your device will be retrieving its `DevID` and setting an appropriate `AppEUI` and `AppKey`.  The `DevID` is used to tell the network to look for your device.  The `AppEUI` and `AppKey` are used for the network to correctly authenticate to your device.  In OpenChirp you can set your own `AppEUI` and `AppKey` when linking in your device.  The `DevID` comes from the device itself.
