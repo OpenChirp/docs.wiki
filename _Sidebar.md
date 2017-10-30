@@ -1,6 +1,5 @@
 <a href="Home"><img src="https://raw.githubusercontent.com/OpenChirp/docs/master/openchirp-text.png" align="top" height="50" ></a>
 
-* [REST API](https://openchirp.github.io/api_doc/)
 * [Simple Device Tutorial](simple-device-tutorial)
 * [PubSub Overview](pubsub-overview)
 * [Time Series Data](time-series-database)
@@ -21,3 +20,4 @@
   * Event Trigger
   * [LoRaWAN Gateway](LoRaWANGatewayService)
   * [Custom Service](ServicesDevelopment)
+* [REST API](https://openchirp.github.io/api_doc/)
