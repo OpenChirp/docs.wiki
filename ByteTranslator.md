@@ -11,6 +11,8 @@ For each direction, you need to specify `names` and `types` for each data field 
 
 [Byte Translator Service Source](https://github.com/OpenChirp/bytetranslator-service)
 
+## Simple Example
+
 Byte Translator simply translates the elements in a binary array into decimal values and maps them to a transducer name.  So for example, if you send the following three values:
 
     uint8_t array[4];
