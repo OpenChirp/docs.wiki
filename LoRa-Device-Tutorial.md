@@ -17,3 +17,4 @@ Though the firmware is specific to your device, here are some common devices wit
  * [MultiTech Mdot](Mdot)
 
 ### Step 2: Create a device in OpenChirp
+Creating a LoRa client device is the same as creating any other OpenChirp device.  Please follow the [Device Tutorial](Devices).
