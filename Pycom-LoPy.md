@@ -4,9 +4,11 @@ The [LoPy](https://pycom.io/product/lopy/) from Pycom is a great module that mat
 
 ![LoPy Image](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy-sm.jpg)
 
-
+## First Setup the LoPy
 1. Download the pycom software from [pycom's website ](https://docs.pycom.io/chapter/gettingstarted/installation/firmwaretool.html) to update the LoPy firmware (optional)
 2. Install ATOM as described in the [LoPy Install Instructions](https://docs.pycom.io/chapter/gettingstarted/installation/pymakr.html)
+
+## Get the LoPy on OpenChirp
 
 
 Under Construction, Todo:
