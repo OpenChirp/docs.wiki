@@ -1,5 +1,3 @@
-**TODO: Populate this page with more examples with return values as well...**
-
 You can use the REST interface to request time series data from transducers as described here:
 
 https://openchirp.github.io/api_doc/#get-values-from-a-transducer
@@ -19,3 +17,6 @@ Just as a reminder, **_transducerID_** can easily be found from a device using:
 curl -u ID:TOKEN -G "http://openchirp.andrew.cmu.edu:7000/api/
 device/DEVICE_ID/transducer/"
 ```
+
+
+**TODO: Populate this page with more examples with return values as well...**
