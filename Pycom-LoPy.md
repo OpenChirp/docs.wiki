@@ -1,6 +1,6 @@
 # Pycom LoPy Module with OpenChirp
 
-This page describes how to setup and install a [pycom LoPy](https://pycom.io/product/lopy/) board with OpenChirp.
+The [LoPy](https://pycom.io/product/lopy/) from Pycom is a great module that mates an ESP32 processor running Python with LoRa, WiFi and BLE radios. Its super easy to quickly get going with the ability to send an receive using an onboard Python interpreter. This page describes how to setup and install a board with OpenChirp. Its worth noting that while this is an easy way to get going quickly its unclear how power efficient the ESP32 running Python is in its current form.  We are doing some testing, but its likely not as efficient as boards that are optimized specifically for power.  Below is a photo of the LoPy with a standard I/O expansion kit for connecting to GPIO.
 
 ![LoPy Image](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy-sm.jpg)
 
