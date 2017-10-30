@@ -8,11 +8,8 @@ The [LoPy](https://pycom.io/product/lopy/) from Pycom is a great module that mat
 1. Download the pycom software from [pycom's website ](https://docs.pycom.io/chapter/gettingstarted/installation/firmwaretool.html) to update the LoPy firmware (optional)
 2. Install ATOM as described in the [LoPy Install Instructions](https://docs.pycom.io/chapter/gettingstarted/installation/pymakr.html)
 
+## Setup the Firmware on the LoPy
+
 ## Get the LoPy on OpenChirp
 
-
-Under Construction, Todo:
-1. Push LoPy demo program (sends a counter and sets an LED based on incoming data)
-2. Show how to pair it with the device (appEUI and key don't matter, DevID comes from LoPy)
-3. Show demo with ByteTranslator
-4. Add photo with correct antenna plug
+Connect your device to OpenChirp using the [LoRa Device Tutorial](LoRa-Device-Tutorial)
