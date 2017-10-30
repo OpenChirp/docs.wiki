@@ -24,3 +24,8 @@ Once you have a device in hand with its `DevID` and you have created an OpenChir
 
 Go to your device and click on the "Services" tab at the top.  Enter the parameters as shown below:
 ![LoRaWAN Service Parameters](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lorawan-service-an.png)
+
+Once your device has joined the network, you can refresh your browser and see the updated status as shown below:
+
+![LoRaWAN success](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lorawan-success.png)
+
