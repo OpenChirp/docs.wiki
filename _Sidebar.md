@@ -15,8 +15,8 @@
     * [RAK831](RAK831)
     * [Multitech Conduit](Multitech-Conduit)
 * [Services](Services)
-  * [Easybits](Easybits)
   * [Byte Translator](ByteTranslator)
+  * [Easybits](Easybits)
   * Time Series Storage
   * Event Trigger
   * [LoRaWAN Gateway](LoRaWANGatewayService)
