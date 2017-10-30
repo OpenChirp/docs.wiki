@@ -1,4 +1,4 @@
-It is easy to add your own gateway that can locally service your devices and help extend the network.  The more gateways people install the larger and our network becomes.  The gateways can also coordinate with each other to significantly reduce the energy used by clients when transmitting.
+It is easy to add your own gateway that can locally service your devices and help extend the network.  The more gateways people install the larger and our network becomes.  The gateways can also coordinate with each other to significantly reduce the energy used by clients when transmitting.  Each gateway will easily entirely cover a house or possibly even a large commercial space.  For outside coverage, its best to install gateways on rooftops with larger antennas.  For indoor coverage, a central location is best.
 
 ## Tested Platforms
 
