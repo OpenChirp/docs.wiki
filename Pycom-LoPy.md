@@ -10,6 +10,10 @@ The [LoPy](https://pycom.io/product/lopy/) from Pycom is a great module that mat
 
 ## Setup the Firmware on the LoPy
 
+**Under Construction**
+This section needs to talk about cloning a LoPy demo app and setting the right parameters.  One tricky thing was reading the DevID, so talk about that...
+
+
 ## Get the LoPy on OpenChirp
 
 Skip to Step 2 in the [LoRa Device Tutorial](LoRa-Device-Tutorial) to walk through setting it up on OpenChirp.  Remember that we need the `DevID` from your node and you have to generate a `AppEUI` and `AppKey` for your devices.
