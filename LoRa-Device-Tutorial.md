@@ -18,3 +18,9 @@ Though the firmware is specific to your device, here are some common devices wit
 
 ### Step 2: Create a device in OpenChirp
 Creating a LoRa client device is the same as creating any other OpenChirp device.  Please follow the [Device Tutorial](Devices).
+
+### Step 3: Adding the LoraWAN service
+Once you have a device in hand with its `DevID` and you have created an OpenChirp Device with a known end point, you need to add the LoRaWAN service. 
+
+Go to your device and click on the "Services" tab at the top.  Enter the parameters as shown below:
+![LoRaWAN Service Parameters](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lorawan-service-an.png)
