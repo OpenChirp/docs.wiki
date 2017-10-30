@@ -2,8 +2,8 @@ When setting up a LoRa client device, you need to do five main steps:
 1. Setup the firmware on the specific device and get the LoRa `DevID` (specific to device, see below)
 2. Create a description for the device in OpenChirp (described in [Device Tutorial](Devices))
 3. Add the LoraWAN service in OpenChirp and input the `DevID`
-4. Add a decoder service ([Byte Translator](ByteTranslator) or [Easybits](Easybits))
-5. Add a TimeSeries datastore service
+4. Add a TimeSeries datastore service
+5. Add a decoder service ([Byte Translator](ByteTranslator) or [Easybits](Easybits))
 
 ### Step 1: Load firmware onto your device
 
@@ -28,4 +28,12 @@ Go to your device and click on the "Services" tab at the top.  Enter the paramet
 Once your device has joined the network, you can refresh your browser and see the updated status as shown below:
 
 ![LoRaWAN success](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lorawan-success.png)
+
+### Step 4: Adding a Timeseries Datastore
+
+At this point, you can also add the `TimeSeries Datastore` service (no parameters required) and see if your base64 encoded messages are appearing in `rawrx` in the `Transducer` tab.  A timeseries data store must be added to automatically populate the transducer when data arrives.   At this point, if you see base64 data, you have successfully linked your device!
+
+### Step 5: Adding a packet decoder
+
+
 
