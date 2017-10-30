@@ -12,4 +12,4 @@ The [LoPy](https://pycom.io/product/lopy/) from Pycom is a great module that mat
 
 ## Get the LoPy on OpenChirp
 
-Connect your device to OpenChirp using the [LoRa Device Tutorial](LoRa-Device-Tutorial)
+Skip to Step 2 in the [LoRa Device Tutorial](LoRa-Device-Tutorial) to walk through setting it up on OpenChirp.  Remember that we need the `DevID` from your node and you have to generate a `AppEUI` and `AppKey` for your devices.
