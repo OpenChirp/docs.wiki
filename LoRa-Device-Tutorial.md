@@ -31,9 +31,36 @@ Once your device has joined the network, you can refresh your browser and see th
 
 ### Step 4: Adding a Timeseries Datastore
 
-At this point, you can also add the `TimeSeries Datastore` service (no parameters required) and see if your base64 encoded messages are appearing in `rawrx` in the `Transducer` tab.  A timeseries data store must be added to automatically populate the transducer when data arrives.   At this point, if you see base64 data, you have successfully linked your device!
+At this point, you can also add the `TimeSeries Datastore` service (no parameters required) and see if your base64 encoded messages are appearing in `rawrx` in the `Transducer` tab.  A timeseries data store must be added to automatically populate the transducer when data arrives.   
+
+**At this point, if you see base64 data, you have successfully linked your device!**
 
 ### Step 5: Adding a packet decoder
 
+In order to covert the base64 data into actual values, you can use one of the various packet decoders provided within OpenChirp.  The key is mapping the raw byte values in the stream sent over the air from your device into actual Transducer elements.  These can then be easily viewed and utilized by other services or applications.  We have two main options:
+1. [Byte Translator](ByteTranslator)
+2. [Easybits](Easybits)
+
+Byte Translator simply translates the elements in a binary array into decimal values and maps them to a transducer name.  So for example, if you send the following three values:
+
+    uint8_t array[4];
+    uint8_t light;
+    uint16_t temp;
+    uint8_t humidity;
+
+in C you might send them in an array like this:
+
+    array[0]=light;
+    array[1]= temp >> 8;
+    array[2]= temp & 0xFF;
+    array[3] = humidity;
+    status=lora_send(array,sizeof(array));
+
+If you add the ByteTranslator Service, you can decode this with the following:
+![Byte Translator](https://github.com/OpenChirp/docs/blob/master/device-tutorial/byteTransator.png)
 
 
+[Easybits](Easybits) is uses Google ProtoBufs to transmit data.  This is slightly more involved but has the advantage of being able to cope with fragmentation and automatically applying compression.  More advanced applications or those requiring packets longer than a few bytes should consider using it.  
+
+
+You can also transmit downstream data by creating a `rawtx` transducer.  This expects base64 encoded data similar to what arrives in `rawrx`.  This data will be transmitted to your node as a standard byte array.  You can either write directly to `rawtx` or link it in a similar manner to transducers the way we did for the upstream data.
