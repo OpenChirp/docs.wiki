@@ -9,10 +9,11 @@ When setting up a LoRa client device, you need to do five main steps:
 
 The most important aspect of the firmware on your device will be retrieving its `DevID` and setting an appropriate `AppEUI` and `AppKey`.  The `DevID` is used to tell the network to look for your device.  The `AppEUI` and `AppKey` are used for the network to correctly authenticate to your device.  In OpenChirp you can set your own `AppEUI` and `AppKey` when linking in your device.  The `DevID` comes from the device itself.
 
+A typical `AppEUI` is a 16 digit hex number like `0000000000000000` and typical `AppKey` is a 24 digit random hex string like `11B0282A189465B0B4D2D8C7FA38548C`.  Both can be shared across all of your devices, but the `DevID` is unique for each device.
+
 Though the firmware is specific to your device, here are some common devices with examples that work with OpenChirp:
  * [PyCom LoPy](Pycom-LoPy)
  * [LoRaBUG](LoRaBUG)
  * [MultiTech Mdot](Mdot)
 
 ### Step 2: Create a device in OpenChirp
-
