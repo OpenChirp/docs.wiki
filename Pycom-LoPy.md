@@ -2,7 +2,7 @@
 
 This page describes how to setup and install a [pycom LoPy](https://pycom.io/product/lopy/) board with OpenChirp.
 
-![LoPy Image](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy.jpg)
+![LoPy Image](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy-sm.jpg)
 
 
 1. Download the pycom software from [pycom's website ](https://docs.pycom.io/chapter/gettingstarted/installation/firmwaretool.html) to update the LoPy firmware (optional)
