@@ -21,4 +21,3 @@
   * Event Trigger
   * [LoRaWAN Gateway](LoRaWANGatewayService)
   * [Custom Service](ServicesDevelopment)
-* [Hardware](Hardware)
