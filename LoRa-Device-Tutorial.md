@@ -13,6 +13,14 @@ The most important aspect of the firmware on your device will be retrieving its 
 
 A typical `AppEUI` is a 16 digit hex number like `0000000000000000` and typical `AppKey` is a 24 digit random hex string like `11B0282A189465B0B4D2D8C7FA38548C`.  Both can be shared across all of your devices, but the `DevID` is unique for each device.
 
+To randomly generate hex string, run the following in python:
+
+    import random, string
+
+    rand_str = lambda n: ''.join([random.choice(string.hexdigits[:-6]) for i in xrange(n)])
+
+    print("Application EUI: %s Application Key: %s" % (rand_str(16), rand_str(24)))
+
 Though the firmware is specific to your device, here are some common devices with examples that work with OpenChirp:
  * [PyCom LoPy](Pycom-LoPy)
  * [LoRaBUG](LoRaBUG)
