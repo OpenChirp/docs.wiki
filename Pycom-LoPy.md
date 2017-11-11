@@ -9,13 +9,45 @@ The [LoPy](https://pycom.io/product/lopy/) from Pycom is a great module that mat
 2. Install ATOM as described in the [LoPy Install Instructions](https://docs.pycom.io/chapter/gettingstarted/installation/pymakr.html)
 
 ## Setup the Firmware on the LoPy
+In Atom, 
+More -> Get serial ports
+Settings -> Global settings -> Device address (Paste your device address here!)
+Connect
 
-**Under Construction**
-This section needs to talk about cloning a LoPy demo app and setting the right parameters.  One tricky thing was reading the DevID, so talk about that...
+To figure out the DevID, copy and paste the following into an empty document (File -> New File)
+
+    from network import LoRa
+    import binascii
+    
+    # Initialize LoRa in LORAWAN mode.
+    lora = LoRa(mode=LoRa.LORAWAN, adr=True, public=True, tx_retries=0)
+    
+    print("Mac ", binascii.hexlify(lora.mac()))
+
+Simply, Run. Write this down as you will need this to setup the device on OpenChirp (copy & paste doesn't work with this terminal). 
 
 ## Get the LoPy on OpenChirp
+The examples project can be cloned from this [repo](https://github.com/OpenChirp/pycom-examples). 
+1. File -> Add Project Folder
+2. Update pymakr.conf with your device address (get from More -> Get serial ports)
+3. Open main.py, update your application eui and key
+4. Write program to flash (Packages -> Pymakr -> Synchronize project or Upload)
 
-**Under Construction**
-Start off by adding a demo template device here, then they can skip to step 3 to finish it off
+Note: you can safely disconnect your serial communication by selecting the up/down chevron on the far right hand side of the pycom console.
+
+Lopy can comes with 1 of the 3 useful companion boards:
+
+## Expansionboard:
+
+![LoPy Exp](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp.png)
+![LoPy Exp Deployable](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp_closed.png)
+
+Note: you will need this to upgrade the firmware of your lopy.
+
+## Pytrack:
+![LoPy Pytrack](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pytrack.png)
+
+## Pysense:
+![LoPy Pysense](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pysense.png)
 
 Skip to Step 3 in the [LoRa Device Tutorial](LoRa-Device-Tutorial) to walk through setting it up on OpenChirp.  Remember that we need the `DevID` from your node and you have to generate a `AppEUI` and `AppKey` for your devices.
