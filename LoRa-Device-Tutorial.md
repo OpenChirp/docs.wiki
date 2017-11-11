@@ -70,7 +70,7 @@ If you add the ByteTranslator Service, you can decode this with the following:
 ![Byte Translator](https://github.com/OpenChirp/docs/blob/master/device-tutorial/byteTransator.png)
 
 
-[Easybits](Easybits) is uses Google ProtoBufs to transmit data.  This is slightly more involved but has the advantage of being able to cope with fragmentation and automatically applying compression.  More advanced applications or those requiring packets longer than a few bytes should consider using it.  
+[Easybits](Easybits) uses Google ProtoBufs to transmit data.  This is slightly more involved but has the advantage of being able to cope with fragmentation and automatically applying compression.  More advanced applications or those requiring packets longer than a few bytes should consider using it.
 
 
 You can also transmit downstream data by creating a `rawtx` transducer.  This expects base64 encoded data similar to what arrives in `rawrx`.  This data will be transmitted to your node as a standard byte array.  You can either write directly to `rawtx` or link it in a similar manner to transducers the way we did for the upstream data.
