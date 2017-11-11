@@ -1,5 +1,7 @@
 This tutorial will show you how to add a LoRa Gateway using a [MultiTech Conduit (`MTCDT`)](http://www.multitech.net/developer/products/multiconnect-conduit-platform/) and a LoRa accessory board (`MTAC-LORA`) to OpenChirp. 
 
+![LoPy Image](https://github.com/OpenChirp/docs/blob/master/device-tutorial/mtcdt.png)
+
 ## Create an OpenChirp Device and Generate the Device Token
 Please follow the [Devices Tutorial](Devices) to create an OpenChirp Device and Generate a Device Token.
 You will need the device `id`, `endpoint`, and the device `token` later for configuring the lora-gateway-bridge. Use the `LoRa Gateway Template` when making your device so you have all of the standard transducers. After you are done setting up your MultiTech Conduit, you will install a `LoRaWAN Gateway Service` which will take a `gateway_ID` that is generated from the software running on your MultiTech Conduit. 
