@@ -30,8 +30,9 @@ Simply, Run. Write this down as you will need this to setup the device on OpenCh
 The examples project can be cloned from this [repo](https://github.com/OpenChirp/pycom-examples). 
 1. File -> Add Project Folder
 2. Update pymakr.conf with your device address (get from More -> Get serial ports)
-3. Open main.py, update your application eui and key
-4. Write program to flash (Packages -> Pymakr -> Synchronize project or Upload)
+3. Connect (make sure only one project folder is added to your working project tree since pymakr will try to flash your device with root folder)
+4. Open main.py, update your application eui and key (you will have to generate this!)
+5. Write program to flash (Packages -> Pymakr -> Synchronize project or Upload)
 
 Note: you can safely disconnect your serial communication by selecting the up/down chevron on the far right hand side of the pycom console.
 
