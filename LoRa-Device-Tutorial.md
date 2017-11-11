@@ -13,7 +13,7 @@ The most important aspect of the firmware on your device will be retrieving its 
 
 A typical `AppEUI` is a 16 digit hex number like `0000000000000000` and typical `AppKey` is a 24 digit random hex string like `11B0282A189465B0B4D2D8C7FA38548C`.  Both can be shared across all of your devices, but the `DevID` is unique for each device.
 
-To randomly generate hex string, run the following in python:
+To pseudorandomly generate hex string, run the following in python:
 
     import random, string
 
