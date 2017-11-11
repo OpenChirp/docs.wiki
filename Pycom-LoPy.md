@@ -36,7 +36,7 @@ The examples project can be cloned from this [repo](https://github.com/OpenChirp
 
 Note: you can safely disconnect your serial communication by selecting the up/down chevron on the far right hand side of the pycom console.
 
-Lopy can comes with 1 of the 3 useful companion boards:
+LoPy can be used with 1 of the 3 useful companion boards:
 ## Expansionboard:
 
 ![LoPy Exp](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp.png)
