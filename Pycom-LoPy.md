@@ -69,3 +69,20 @@ You will want to setup the following three services:
 2. TimeSeries Storage
 3. Byte Translator
 
+![Screen 1](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide1.png)
+
+![Screen 2](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide2.png)
+
+![Screen 3](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide3.png)
+
+![Screen 4](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide4.png)
+
+![Screen 5](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide5.png)
+
+![Screen 6](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide6.png)
+
+![Screen 7](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide7.png)
+
+![Screen 8](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide8.png)
+
+![Screen 9](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide9.png)
