@@ -57,3 +57,16 @@ Documentations can be found at [docs.pycom.io - 4.3.2](https://docs.pycom.io/cha
 ![LoPy Pysense](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pysense.png)
 
 Skip to Step 3 in the [LoRa Device Tutorial](LoRa-Device-Tutorial) to walk through setting it up on OpenChirp.  Remember that we need the `DevID` from your node and you have to generate a `AppEUI` and `AppKey` for your devices.
+
+## LoPyo Demo with ByteTranslator:
+To test sending and receiving data on OpenChirp using the LoPy, try running this test project:
+https://github.com/OpenChirp/LoPyDemo
+
+This project will send three uint8 values every five seconds over LoRaWAN and will print out any data received from the server.  Make sure to set the APP_EUI and APP_KEY as described above.
+
+You will want to setup the following three services:
+1. LoRaWAN
+2. Byte Translator
+3. TimeSeries Storage
+
+
