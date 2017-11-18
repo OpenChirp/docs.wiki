@@ -62,11 +62,10 @@ Skip to Step 3 in the [LoRa Device Tutorial](LoRa-Device-Tutorial) to walk throu
 To test sending and receiving data on OpenChirp using the LoPy, try running this test project:
 https://github.com/OpenChirp/LoPyDemo
 
-This project will send three uint8 values every five seconds over LoRaWAN and will print out any data received from the server.  Make sure to set the APP_EUI and APP_KEY as described above.
+This project will send three uint8 values every five seconds over LoRaWAN and will print out any data received from the server.  Make sure to set the APP_EUI and APP_KEY as described above.  You can create a device for this demo using the "LoPy Simple Demo Template" or build it from scratch as described below.
 
 You will want to setup the following three services:
 1. LoRaWAN
-2. Byte Translator
-3. TimeSeries Storage
-
+2. TimeSeries Storage
+3. Byte Translator
 
