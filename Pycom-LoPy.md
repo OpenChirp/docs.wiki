@@ -86,7 +86,7 @@ When you click on each of these, you should see the LoPy demo program print out 
 
 ![Screen 9](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide9.png)
 
-
+You should now see data appear on the console of the LoPy when you run a command and you should see the received values plotted in the Visualize Tab.
 
 ## Expansionboard:
 
