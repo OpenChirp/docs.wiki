@@ -77,7 +77,7 @@ Configure the LoRaWAN service as follows:
 
 ![Screen 2](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide2.png)
 
-Once a packet is received you will see the "rawrx" field in the "Transducer" page update.  This is technically added by the TimeSeries Service, so that needs to be running for the value to appear.  You many need to refresh the browser window.
+Next, load the demo program onto your LoPy and let it connect to the network. Once a packet is received you will see the "rawrx" field in the "Transducer" page update.  This is technically added by the TimeSeries Service, so that needs to be running for the value to appear.  You many need to refresh the browser window.
 
 ![Screen 3](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide3.png)
 
