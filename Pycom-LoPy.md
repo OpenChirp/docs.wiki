@@ -65,24 +65,42 @@ https://github.com/OpenChirp/LoPyDemo
 This project will send three uint8 values every five seconds over LoRaWAN and will print out any data received from the server.  Make sure to set the APP_EUI and APP_KEY as described above.  You can create a device for this demo using the "LoPy Simple Demo Template" or build it from scratch as described below.
 
 You will want to setup the following three services:
-1. LoRaWAN
+1. LoRaWAN Service
 2. TimeSeries Storage
 3. Byte Translator
 
+You will add services on the "Services" tab of the OpenChirp web portal.  First, add the TimeSeries service and then add the LoRaWAN Service.
+
 ![Screen 1](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide1.png)
+
+Configure the LoRaWAN service as follows:
 
 ![Screen 2](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide2.png)
 
+Once a packet is received you will see the "rawrx" field in the "Transducer" page update.  This is technically added by the TimeSeries Service, so that needs to be running for the value to appear.  You many need to refresh the browser window.
+
 ![Screen 3](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide3.png)
+
+Next add the "Byte Translator" service to convert raw data into transducers.  For the purpose of the demo, configure it as shown below:
 
 ![Screen 4](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide4.png)
 
+Now once data arrives, you will see the following uplink data types appear.
+
 ![Screen 5](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide5.png)
+
+Add the downlink transducers yourself using the "Transducer" tab.  The units don't really matter, but make sure to set "Actuable" flag to "true".
 
 ![Screen 6](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide6.png)
 
+Now create a command to test if the downlink is working.
+
 ![Screen 7](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide7.png)
 
+You can add a variety as follows:
+
 ![Screen 8](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide8.png)
+
+When you click on each of these, you should see the LoPy demo program print out the value.  To review, these are the types that will eventually appear in your Transducer list if everything is working correctly:
 
 ![Screen 9](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide9.png)
