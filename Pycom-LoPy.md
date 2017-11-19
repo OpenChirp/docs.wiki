@@ -58,7 +58,7 @@ Documentations can be found at [docs.pycom.io - 4.3.2](https://docs.pycom.io/cha
 
 Skip to Step 3 in the [LoRa Device Tutorial](LoRa-Device-Tutorial) to walk through setting it up on OpenChirp.  Remember that we need the `DevID` from your node and you have to generate a `AppEUI` and `AppKey` for your devices.
 
-## LoPyo Demo with ByteTranslator:
+## Simple LoPyo Demo with Byte Translator:
 To test sending and receiving data on OpenChirp using the LoPy, try running this test project:
 https://github.com/OpenChirp/LoPyDemo
 
