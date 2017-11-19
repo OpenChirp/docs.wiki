@@ -37,26 +37,7 @@ The examples project can be cloned from this [repo](https://github.com/OpenChirp
 Note: you can safely disconnect your serial communication by selecting the up/down chevron on the far right hand side of the pycom console.
 
 LoPy can be used with 1 of the 3 useful companion boards:
-## Expansionboard:
 
-![LoPy Exp](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp.png)
-![LoPy Exp Deployable](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp_closed.png)
-
-Note: you will need this to upgrade the firmware of your LoPy.
-
-## Pytrack:
-Follow the instructions can be found at [docs.pycom.io - 4.2.1](https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html) to update the firmware (recommended).
-
-Documentations can be found at [docs.pycom.io - 4.3.1](https://docs.pycom.io/chapter/pytrackpysense/apireference/pytrack.html).
-![LoPy Pytrack](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pytrack.png)
-
-## Pysense:
-Follow the instructions can be found at [docs.pycom.io - 4.2.1](https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html) to update the firmware (recommended). 
-
-Documentations can be found at [docs.pycom.io - 4.3.2](https://docs.pycom.io/chapter/pytrackpysense/apireference/pysense.html).
-![LoPy Pysense](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pysense.png)
-
-Skip to Step 3 in the [LoRa Device Tutorial](LoRa-Device-Tutorial) to walk through setting it up on OpenChirp.  Remember that we need the `DevID` from your node and you have to generate a `AppEUI` and `AppKey` for your devices.
 
 ## Simple LoPyo Demo with Byte Translator:
 To test sending and receiving data on OpenChirp using the LoPy, try running this test project:
@@ -104,3 +85,26 @@ You can add a variety as follows:
 When you click on each of these, you should see the LoPy demo program print out the value.  To review, these are the types that will eventually appear in your Transducer list if everything is working correctly:
 
 ![Screen 9](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide9.png)
+
+
+
+## Expansionboard:
+
+![LoPy Exp](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp.png)
+![LoPy Exp Deployable](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp_closed.png)
+
+Note: you will need this to upgrade the firmware of your LoPy.
+
+## Pytrack:
+Follow the instructions can be found at [docs.pycom.io - 4.2.1](https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html) to update the firmware (recommended).
+
+Documentations can be found at [docs.pycom.io - 4.3.1](https://docs.pycom.io/chapter/pytrackpysense/apireference/pytrack.html).
+![LoPy Pytrack](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pytrack.png)
+
+## Pysense:
+Follow the instructions can be found at [docs.pycom.io - 4.2.1](https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html) to update the firmware (recommended). 
+
+Documentations can be found at [docs.pycom.io - 4.3.2](https://docs.pycom.io/chapter/pytrackpysense/apireference/pysense.html).
+![LoPy Pysense](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pysense.png)
+
+Skip to Step 3 in the [LoRa Device Tutorial](LoRa-Device-Tutorial) to walk through setting it up on OpenChirp.  Remember that we need the `DevID` from your node and you have to generate a `AppEUI` and `AppKey` for your devices.
