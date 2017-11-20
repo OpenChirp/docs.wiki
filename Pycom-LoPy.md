@@ -48,9 +48,6 @@ We provide demo code and an OpenChirp template for the PySense shield that makes
 
 Its important to note that you need to install the PySense Firmware before using this project.  You can find instructions for that here: https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html
 
-
-Follow the instructions can be found at [docs.pycom.io - 4.2.1](https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html) to update the firmware (recommended). 
-
 A demo OpenChirp Demo project can be found here:
 https://github.com/OpenChirp/PySenseDemo
 
