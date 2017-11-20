@@ -39,8 +39,44 @@ Note: you can safely disconnect your serial communication by selecting the up/do
 LoPy can be used with 1 of the 3 useful companion boards:
 
 
+
+
+## Expansionboard:
+
+![LoPy Exp](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp.png)
+![LoPy Exp Deployable](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp_closed.png)
+
+Note: you will need this to upgrade the firmware of your LoPy.
+
+## Pytrack:
+Follow the instructions can be found at [docs.pycom.io - 4.2.1](https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html) to update the firmware (recommended).
+
+Documentations can be found at [docs.pycom.io - 4.3.1](https://docs.pycom.io/chapter/pytrackpysense/apireference/pytrack.html).
+![LoPy Pytrack](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pytrack.png)
+
+## PySense:
+We provide demo code and an OpenChirp template for the PySense shield that makes it easy to connect with OpenChirp.
+
+Its important to note that you need to install the PySense Firmware before using this project.  You can find instructions for that here: https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html
+
+
+Follow the instructions can be found at [docs.pycom.io - 4.2.1](https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html) to update the firmware (recommended). 
+
+A demo OpenChirp Demo project can be found here:
+https://github.com/OpenChirp/PySenseDemo
+
+Install this project, run it and record the DevEUI provided from your board at startup.  You will need to enter this into the OpenChirp Web Portal.
+
+
+
+
+Documentations can be found at [docs.pycom.io - 4.3.2](https://docs.pycom.io/chapter/pytrackpysense/apireference/pysense.html).
+![LoPy Pysense](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pysense.png)
+
+
+
 ## Simple LoPyo Demo with Byte Translator:
-To test sending and receiving data on OpenChirp using the LoPy, try running this test project:
+To test sending and receiving your own raw data on OpenChirp using the LoPy and configuring your own device, try running this test project:
 https://github.com/OpenChirp/LoPyDemo
 
 This project will send three uint8 values every five seconds over LoRaWAN and will print out any data received from the server.  Make sure to set the APP_EUI and APP_KEY as described above.  You can create a device for this demo using the "LoPy Simple Demo Template" or build it from scratch as described below.
@@ -87,35 +123,3 @@ When you click on each of these, you should see the LoPy demo program print out 
 ![Screen 9](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide9.png)
 
 You should now see data appear on the console of the LoPy when you run a command and you should see the received values plotted in the Visualize Tab.
-
-## Expansionboard:
-
-![LoPy Exp](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp.png)
-![LoPy Exp Deployable](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp_closed.png)
-
-Note: you will need this to upgrade the firmware of your LoPy.
-
-## Pytrack:
-Follow the instructions can be found at [docs.pycom.io - 4.2.1](https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html) to update the firmware (recommended).
-
-Documentations can be found at [docs.pycom.io - 4.3.1](https://docs.pycom.io/chapter/pytrackpysense/apireference/pytrack.html).
-![LoPy Pytrack](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pytrack.png)
-
-## PySense:
-We provide demo code and an OpenChirp template for the PySense shield that makes it easy to connect with OpenChirp.
-
-Its important to note that you need to install the PySense Firmware before using this project.  You can find instructions for that here: https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html
-
-
-Follow the instructions can be found at [docs.pycom.io - 4.2.1](https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html) to update the firmware (recommended). 
-
-A demo OpenChirp Demo project can be found here:
-https://github.com/OpenChirp/PySenseDemo
-
-Install this project, run it and record the DevEUI provided from your board at startup.  You will need to enter this into the OpenChirp Web Portal.
-
-
-
-
-Documentations can be found at [docs.pycom.io - 4.3.2](https://docs.pycom.io/chapter/pytrackpysense/apireference/pysense.html).
-![LoPy Pysense](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pysense.png)
