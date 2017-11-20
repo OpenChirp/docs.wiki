@@ -41,9 +41,6 @@ Note: you can safely disconnect your serial communication by selecting the up/do
 LoPy can be used with 1 of the 3 useful companion boards:
 
 
-
-
-
 ## PySense
 We provide demo code and an OpenChirp template for the PySense shield that makes it easy to connect with OpenChirp.
 
