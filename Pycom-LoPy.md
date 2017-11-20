@@ -90,7 +90,7 @@ More documentations can be found at [docs.pycom.io - 4.3.2](https://docs.pycom.i
 Note: you will need this to upgrade the firmware of your LoPy.
 
 
-## Simple LoPyo Demo with Byte Translator:
+## Simple LoPy Demo with Byte Translator:
 To test sending and receiving your own raw data on OpenChirp using the LoPy and configuring your own device, try running this test project:
 https://github.com/OpenChirp/LoPyDemo
 
