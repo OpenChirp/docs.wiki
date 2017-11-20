@@ -45,6 +45,8 @@ LoPy can be used with 1 of the 3 useful companion boards:
 ## PySense:
 We provide demo code and an OpenChirp template for the PySense shield that makes it easy to connect with OpenChirp.
 
+![LoPy Pysense](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pysense.png)
+
 Its important to note that you need to install the PySense Firmware before using this project.  You can find instructions for that here: https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html
 
 
@@ -79,8 +81,7 @@ This screen shows where to enter the DevEUI:
 ![Screen 4](https://github.com/OpenChirp/docs/blob/master/pysense/Slide4.png)
 
 
-Documentations can be found at [docs.pycom.io - 4.3.2](https://docs.pycom.io/chapter/pytrackpysense/apireference/pysense.html).
-![LoPy Pysense](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pysense.png)
+More documentations can be found at [docs.pycom.io - 4.3.2](https://docs.pycom.io/chapter/pytrackpysense/apireference/pysense.html).
 
 
 ## Expansionboard:
