@@ -41,18 +41,6 @@ LoPy can be used with 1 of the 3 useful companion boards:
 
 
 
-## Expansionboard:
-
-![LoPy Exp](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp.png)
-![LoPy Exp Deployable](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp_closed.png)
-
-Note: you will need this to upgrade the firmware of your LoPy.
-
-## Pytrack:
-Follow the instructions can be found at [docs.pycom.io - 4.2.1](https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html) to update the firmware (recommended).
-
-Documentations can be found at [docs.pycom.io - 4.3.1](https://docs.pycom.io/chapter/pytrackpysense/apireference/pytrack.html).
-![LoPy Pytrack](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pytrack.png)
 
 ## PySense:
 We provide demo code and an OpenChirp template for the PySense shield that makes it easy to connect with OpenChirp.
@@ -68,11 +56,25 @@ https://github.com/OpenChirp/PySenseDemo
 Install this project, run it and record the DevEUI provided from your board at startup.  You will need to enter this into the OpenChirp Web Portal.
 
 
+![Screen 1](https://github.com/OpenChirp/docs/blob/master/pysense/Slide1.png)
+
+![Screen 2](https://github.com/OpenChirp/docs/blob/master/pysense/Slide2.png)
+
+![Screen 3](https://github.com/OpenChirp/docs/blob/master/pysense/Slide3.png)
+
+![Screen 4](https://github.com/OpenChirp/docs/blob/master/pysense/Slide4.png)
 
 
 Documentations can be found at [docs.pycom.io - 4.3.2](https://docs.pycom.io/chapter/pytrackpysense/apireference/pysense.html).
 ![LoPy Pysense](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pysense.png)
 
+
+## Expansionboard:
+
+![LoPy Exp](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp.png)
+![LoPy Exp Deployable](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp_closed.png)
+
+Note: you will need this to upgrade the firmware of your LoPy.
 
 
 ## Simple LoPyo Demo with Byte Translator:
@@ -123,3 +125,12 @@ When you click on each of these, you should see the LoPy demo program print out 
 ![Screen 9](https://github.com/OpenChirp/docs/blob/master/lopy-screens/Slide9.png)
 
 You should now see data appear on the console of the LoPy when you run a command and you should see the received values plotted in the Visualize Tab.
+
+
+
+## Pytrack:
+Follow the instructions can be found at [docs.pycom.io - 4.2.1](https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html) to update the firmware (recommended).
+
+Documentations can be found at [docs.pycom.io - 4.3.1](https://docs.pycom.io/chapter/pytrackpysense/apireference/pytrack.html).
+![LoPy Pytrack](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pytrack.png)
+
