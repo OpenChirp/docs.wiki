@@ -40,8 +40,8 @@ OpenChirp accomplishes the above goals by providing an infrastructure that sits 
 
 Get started by trying the [Simple Device Tutorial](simple-device-tutorial) that you can complete entirely using the web portal.
 
-1. Buy and setup a [gateway](https://github.com/OpenChirp/docs/wiki/RHF0M301)
-2. Buy and setup a [sensor](https://github.com/OpenChirp/docs/wiki/Pycom-LoPy)
+1. Setup a [gateway](https://github.com/OpenChirp/docs/wiki/RHF0M301)
+2. Setup a [sensor](https://github.com/OpenChirp/docs/wiki/Pycom-LoPy)
 
 ## Getting Help
 
