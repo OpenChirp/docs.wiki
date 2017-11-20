@@ -56,7 +56,7 @@ Install this project, run it and record the DevEUI provided from your board at s
 To register a device into OpenChirp in three easy steps:
 1. Create device using the "LoPy PySense" template
 2. Set the DevEUI in the LoRaWAN Service config
-3. Thats it!
+3. Collect data!
 
 **Step 1:** Add a new device and choose "LoPy PySense" from the templates
 
