@@ -2,6 +2,8 @@
 
 The [LoPy](https://pycom.io/product/lopy/) from Pycom is a great module that mates an ESP32 processor running Python with LoRa, WiFi and BLE radios. Its super easy to quickly get going with the ability to send an receive using an onboard Python interpreter. This page describes how to setup and install a board with OpenChirp. Its worth noting that while this is an easy way to get going quickly its unclear how power efficient the ESP32 running Python is in its current form.  We are doing some testing, but its likely not as efficient as boards that are optimized specifically for power.  Below is a photo of the LoPy with a standard I/O expansion kit for connecting to GPIO.
 
+The easiest way to get going with the LoPy is to use our PySense demo project and OpenChirp template described in the [PySense](#PySense) section. 
+
 ![LoPy Image](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy-sm.jpg)
 
 ## Setup your LoPy
@@ -42,7 +44,7 @@ LoPy can be used with 1 of the 3 useful companion boards:
 
 
 
-## PySense:
+## PySense
 We provide demo code and an OpenChirp template for the PySense shield that makes it easy to connect with OpenChirp.
 
 ![LoPy Pysense](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pysense.png)
@@ -84,7 +86,7 @@ This screen shows where to enter the DevEUI:
 More documentations can be found at [docs.pycom.io - 4.3.2](https://docs.pycom.io/chapter/pytrackpysense/apireference/pysense.html).
 
 
-## Expansionboard:
+## Expansionboard
 
 ![LoPy Exp](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp.png)
 ![LoPy Exp Deployable](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_exp_closed.png)
@@ -143,9 +145,9 @@ You should now see data appear on the console of the LoPy when you run a command
 
 
 
-## Pytrack:
+## Pytrack
+
 Follow the instructions can be found at [docs.pycom.io - 4.2.1](https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html) to update the firmware (recommended).
 
 Documentations can be found at [docs.pycom.io - 4.3.1](https://docs.pycom.io/chapter/pytrackpysense/apireference/pytrack.html).
 ![LoPy Pytrack](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pytrack.png)
-
