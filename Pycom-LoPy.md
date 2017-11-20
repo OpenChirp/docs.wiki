@@ -101,10 +101,21 @@ Follow the instructions can be found at [docs.pycom.io - 4.2.1](https://docs.pyc
 Documentations can be found at [docs.pycom.io - 4.3.1](https://docs.pycom.io/chapter/pytrackpysense/apireference/pytrack.html).
 ![LoPy Pytrack](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pytrack.png)
 
-## Pysense:
+## PySense:
+We provide demo code and an OpenChirp template for the PySense shield that makes it easy to connect with OpenChirp.
+
+Its important to note that you need to install the PySense Firmware before using this project.  You can find instructions for that here: https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html
+
+
 Follow the instructions can be found at [docs.pycom.io - 4.2.1](https://docs.pycom.io/chapter/pytrackpysense/installation/firmware.html) to update the firmware (recommended). 
+
+A demo OpenChirp Demo project can be found here:
+https://github.com/OpenChirp/PySenseDemo
+
+Install this project, run it and record the DevEUI provided from your board at startup.  You will need to enter this into the OpenChirp Web Portal.
+
+
+
 
 Documentations can be found at [docs.pycom.io - 4.3.2](https://docs.pycom.io/chapter/pytrackpysense/apireference/pysense.html).
 ![LoPy Pysense](https://github.com/OpenChirp/docs/blob/master/device-tutorial/lopy_pysense.png)
-
-Skip to Step 3 in the [LoRa Device Tutorial](LoRa-Device-Tutorial) to walk through setting it up on OpenChirp.  Remember that we need the `DevID` from your node and you have to generate a `AppEUI` and `AppKey` for your devices.
