@@ -55,12 +55,21 @@ https://github.com/OpenChirp/PySenseDemo
 
 Install this project, run it and record the DevEUI provided from your board at startup.  You will need to enter this into the OpenChirp Web Portal.
 
+**Step 1:** Add a new device and choose "LoPy PySense" from the templates
 
 ![Screen 1](https://github.com/OpenChirp/docs/blob/master/pysense/Slide1.png)
 
+**Step 2:** Add your DevEUI to the LoRaWAN service by clicking the "Service" tab and then "View/Update Config" on the LoRaWAN service.
+
+It is normal to see the LoRaWAN service having failed before you enter the DevEUI.
+
 ![Screen 2](https://github.com/OpenChirp/docs/blob/master/pysense/Slide2.png)
 
+This screen shows where to enter the DevEUI:
+
 ![Screen 3](https://github.com/OpenChirp/docs/blob/master/pysense/Slide3.png)
+
+Refresh the browser and look at the "Transducer" tab to see your sensor data!
 
 ![Screen 4](https://github.com/OpenChirp/docs/blob/master/pysense/Slide4.png)
 
