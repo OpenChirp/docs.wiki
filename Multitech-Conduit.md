@@ -162,3 +162,25 @@ The init file and example configuration can be found [here](https://gist.github.
 Using the OpenChirp.io website, navigate to your previously created OpenChirp Device. Navigate to the `Services` tab and click `Link Service`. Select `LoRaWAN Gateway`, input your `gateway_ID`, and click `Save`. After refreshing the page, you should see a status that indicates your gateway was registered with the provided ID.
 
 You may also want to add the `TimeSeries` service for visualizing debug data over time.
+
+
+## Fake GPS coordinates
+
+Edit `/etc/lora-gateway-pf/local_conf.json`
+
+add fake_GPS options:
+
+    {
+     "gateway_conf": {
+         "gateway_ID": "xxxxxxxxxxx",
+         "autoquit_threshold": 5,
+         //"gps_tty_path": "/dev/ttyAMA0",
+         "server_address": "localhost",
+         "serv_port_up": 1700,
+         "serv_port_down": 1700,
+         "fake_gps": true,
+         "ref_latitude": 40.244362,
+         "ref_longitude": -79.519109,
+         "ref_altitude": 0
+     }
+    }
