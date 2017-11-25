@@ -20,5 +20,6 @@
   * Event Trigger
   * [LoRaWAN Gateway](LoRaWANGatewayService)
   * [Custom Service](ServicesDevelopment)
-* [REST API](https://openchirp.github.io/api_doc/)
+* [REST API](REST-Interface)
+  * [REST API docs](https://openchirp.github.io/api_doc/)
   * [Location Tree](Location-Tree)
