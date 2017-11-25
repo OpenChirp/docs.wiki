@@ -21,4 +21,4 @@
   * [LoRaWAN Gateway](LoRaWANGatewayService)
   * [Custom Service](ServicesDevelopment)
 * [REST API](https://openchirp.github.io/api_doc/)
-* [Location Tree](Location-Tree)
+  * [Location Tree](Location-Tree)
