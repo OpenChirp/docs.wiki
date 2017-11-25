@@ -5,6 +5,7 @@ Quick Links:
  * [Location Tree](Location-Tree)
 
 Server: openchirp.andrew.cmu.edu
+
 Port: 7000
 
 Example cURL call:
