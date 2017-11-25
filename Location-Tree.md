@@ -39,6 +39,7 @@ Menu Options:
 4) Remove device from tree (requires: device_id)
 5) Rename Location (requires: location_id)
 6) Print location tree with devices (warning, slow!)
-7) Exit
-:
+7) Delete Location (requires: location_id)
+8) Exit
+: 
 ```
