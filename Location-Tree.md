@@ -5,6 +5,8 @@ You can find more information about the REST interface for managing locations he
 We are in the process of rethinking how devices are managed, so unfortunately the REST interface is not fully reflected by the OpenChirp Portal.  If you have developer access and need to manipulate the location tree, you can use the following command line tool:
 https://github.com/OpenChirp/location_mgmt
 
+Values next to the human readable names in () are either location_ids or device_ids depending on the context.  You can copy and past the ID values when performing operations.
+
 Here is an example of the program's output:
 ```
 python oc_loc_mgmt.py -u user -t a6gyLVaXkKUU4JaYoSaCbAaAaQl5RI
