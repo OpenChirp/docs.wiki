@@ -36,9 +36,11 @@ Any device you create will be given an MQTT endpoint that can be found on the pr
 
 # Transducer Prefix
 
+Within your endpoint, we have the convention of placing transducers in the ```/openchirp/devices/TRANSDUCER_ID/transducer``` directory.  This is where services like the Time-series Data Store looks for new data.  
+
 # Subscribe Example
 
-Below is an example of subscribing to a device using its own token with the following attributes:
+Below is an example of subscribing to a device using the built-in Mosquitto tool with the following attributes:
 * user is set to Device ID: 5a19bb88f76abe01c57abfa6
 * password is set to Device Token: 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez
 * subscribing to end all activity on its endpoint: 'openchirp/devices/5a19bb88f76abe01c57abfa6/#'
