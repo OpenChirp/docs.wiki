@@ -117,7 +117,7 @@ This page will walk you through creating and passing data through your first dev
 2. Access MQTT Feed
 3. Publish/Subscribe from the command line
 
-For more information on how to do these, please refer to the [PubSub Overview](spubsub-overview) page.
+For more information on how to do these, please refer to the [PubSub Overview](pubsub-overview) page.
 
 ## Export Time Series Data from Command line
 
