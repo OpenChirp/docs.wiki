@@ -112,9 +112,12 @@ This page will walk you through creating and passing data through your first dev
  
 
 ## PubSub Interface
+
 1. Generate Device Token
 2. Access MQTT Feed
 3. Publish/Subscribe from the command line
+
+For more information on how to do these, please refer to the [PubSub Overview](spubsub-overview) page.
 
 ## Export Time Series Data from Command line
 
