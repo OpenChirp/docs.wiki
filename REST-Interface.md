@@ -1,4 +1,4 @@
-OpenChirp provides a REST interface for managing devices and their meta information.
+OpenChirp provides a REST interface for managing devices and their meta information.  You can either use the REST API by authenticating with OAuth2 or by using BasicAuth with a generated user or device token.
 
 Quick Links:
  * [REST API](https://openchirp.github.io/api_doc/)
