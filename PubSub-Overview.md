@@ -56,6 +56,8 @@ openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor 60
 openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor 5000
 ```
 
+You should see values update using the "Command" buttons online or if you publish values manually as shown below.
+
 # Publish Example
 
 Below is an example of publishing to a device using the built-in Mosquitto tool with the following attributes:
