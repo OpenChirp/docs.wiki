@@ -1,8 +1,8 @@
 The location tree is a basic tree structure for organizing devices.  Each location has an unique ID much like each device in the system.  A location can have any number of child locations below it.  Devices can be added to locations (a device points to a locations and not the other way around) by setting the "location_id" parameter to the intended location ID.  It is possible that devices point to location IDs that no longer exist.  
 
-There is a REST interface for managing locations that can be found here: https://openchirp.github.io/api_doc/#location
+You can find more information about the REST interface for managing locations here: https://openchirp.github.io/api_doc/#location
 
-We are in the process of rethinking how devices are managed, so unfortunately the REST interface is not fully reflected by the website.  If you have developer access and need to manipulate the location tree, you can use the following command line tool:
+We are in the process of rethinking how devices are managed, so unfortunately the REST interface is not fully reflected by the OpenChirp Portal.  If you have developer access and need to manipulate the location tree, you can use the following command line tool:
 https://github.com/OpenChirp/location_mgmt
 
 Here is an example of the program's output:
