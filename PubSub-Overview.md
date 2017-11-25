@@ -44,6 +44,7 @@ Below is an example of subscribing to a device using the built-in Mosquitto tool
 * user is set to Device ID: 5a19bb88f76abe01c57abfa6
 * password is set to Device Token: 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez
 * subscribing to end all activity on its endpoint: 'openchirp/devices/5a19bb88f76abe01c57abfa6/#'
+* The default server is ```openchirp.andrew.cmu.edu```
 
 ```
 $ mosquitto_sub -v -i monitor2369 -h openchirp.andrew.cmu.edu --cafile /Users/user/anaconda/ssl/cacert.pem -u 5a19bb88f76abe01c57abfa6 -P 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez -t 'openchirp/devices/5a19bb88f76abe01c57abfa6/#'
