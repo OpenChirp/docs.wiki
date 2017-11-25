@@ -49,7 +49,7 @@ Below is an example of subscribing to a device using the built-in Mosquitto tool
 Make sure to set the ```-i``` identifier flag to something unique or Mosquitto will silently fail.
 
 ```
-$ mosquitto_sub -v -i monitor2369 -h openchirp.andrew.cmu.edu --cafile /Users/user/anaconda/ssl/cacert.pem -u 5a19bb88f76abe01c57abfa6 -P 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez -t 'openchirp/devices/5a19bb88f76abe01c57abfa6/#'
+$ mosquitto_sub -v -i monitor2369 -h openchirp.andrew.cmu.edu --cafile /Users/USERID/anaconda/ssl/cacert.pem -u 5a19bb88f76abe01c57abfa6 -P 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez -t 'openchirp/devices/5a19bb88f76abe01c57abfa6/#'
 openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor 10000
 openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor 5000
 openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor 60
@@ -68,5 +68,5 @@ Below is an example of publishing to a device using the built-in Mosquitto tool 
 Make sure to set the ```-i``` identifier flag to something different from your subscriber or Mosquitto will silently fail.
 
 ```
-$ mosquitto_pub -i randomID123 -h openchirp.andrew.cmu.edu --cafile /Users/agr/anaconda/ssl/cacert.pem -u 5a19bb88f76abe01c57abfa6 -P 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez -t 'openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor' -m 1000
+$ mosquitto_pub -i randomID123 -h openchirp.andrew.cmu.edu --cafile /Users/USERID/anaconda/ssl/cacert.pem -u 5a19bb88f76abe01c57abfa6 -P 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez -t 'openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor' -m 1000
 ```
