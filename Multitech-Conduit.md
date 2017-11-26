@@ -166,7 +166,7 @@ You may also want to add the `TimeSeries` service for visualizing debug data ove
 
 ## Fake GPS coordinates
 
-Edit `/etc/lora-gateway-pf/local_conf.json`
+Edit `/var/config/lora/local_conf.json`
 
 add fake_GPS options:
 
