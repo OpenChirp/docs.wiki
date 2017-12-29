@@ -12,4 +12,5 @@ The GPS mapper service allows your transducer to show up on the OpenChirp public
 **Other notes:**
 1. Removing the service will remove your device from the map.  Feel free to add and remove as often as you like.
 2. You can also create a transducer called "gps" and put coordinates in as lat,lon.  For example "40.44,-79.94", without the quotes would be a valid GPS coordinate
-3. We filter out coordinates with 0 in the lat or Lon
+3. We filter out coordinates with 0 in the lat or lon
+4. Some devices like gateways will automatically publish latitude and longitude values, so its easy to place them on the map by adding the service
