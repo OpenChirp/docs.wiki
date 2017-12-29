@@ -1,0 +1,1 @@
+The GPS mapper service allows your transducer to show up on the main public map.
