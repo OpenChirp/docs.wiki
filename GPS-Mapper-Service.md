@@ -14,3 +14,10 @@ The GPS mapper service allows your transducer to show up on the OpenChirp public
 2. You can also create a transducer called "gps" and put coordinates in as lat,lon.  For example "40.44,-79.94", without the quotes would be a valid GPS coordinate
 3. We filter out coordinates with 0 in the lat or lon
 4. Some devices like gateways will automatically publish latitude and longitude values, so its easy to place them on the map by adding the service
+
+
+## GPS Mapper Service Internals
+
+GPS mapper is built using the OpenChirp golang framework.  The framework subscribes to the latitude, longitude and gps channels of any device added.  It then generates a static website that uses leaflet's map interface.  Every 10 seconds it generates a file called "oc-geojson.js" that is read by our "index.html" file.  The framework keeps a local copy of all coordinates and names in a file called "gpsDB.dat" that is loaded upon restart and updated every time a static map is generated. 
+
+When configuring the service make sure to add a Device configuration for "Marker Type" which is used internal to decide about the marker color or layer.
