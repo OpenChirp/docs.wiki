@@ -1,4 +1,4 @@
-The GPS mapper service allows your transducer to show up on the OpenChirp public map. You can add the GPS Mapping service to any device and it will monitor the "latitude", "longitude" and/or "gps" transducers for your device and update its position accordingly.  You can click anywhere on the map to pull up a GPS coordinate.
+The GPS Mapper Service allows your transducer to show up on the OpenChirp public map. You can add the GPS Mapping service to any device and it will monitor the "latitude", "longitude" and/or "gps" transducers for your device and update its position accordingly.  You can click anywhere on the map to pull up a GPS coordinate.
 
 **Providing a transducer with a location is easy:**
 1. Go to your device and click on the "Services" tab
@@ -18,6 +18,41 @@ The GPS mapper service allows your transducer to show up on the OpenChirp public
 
 ## GPS Mapper Service Internals
 
-GPS mapper is built using the OpenChirp golang framework.  The framework subscribes to the latitude, longitude and gps channels of any device added.  It then generates a static website that uses leaflet's map interface.  Every 10 seconds it generates a file called "oc-geojson.js" that is read by our "index.html" file.  The framework keeps a local copy of all coordinates and names in a file called "gpsDB.dat" that is loaded upon restart and updated every time a static map is generated. 
+The [GPS Mapper Service](https://github.com/OpenChirp/gpsmapper-service) is built using the OpenChirp golang framework.  The service subscribes to the latitude, longitude and gps channels of any device added.  It then generates a static website that uses leaflet's map interface.  Every 10 seconds it generates a file called "oc-geojson.js" that is read by our "index.html" file.  The framework keeps a local copy of all coordinates and names in a file called "gpsDB.dat" that is loaded upon restart and updated every time a static map is generated. 
 
-When configuring the service make sure to add a Device configuration for "Marker Type" which is used internal to decide about the marker color or layer.
+When configuring the service make sure to add a Device configuration for "Marker Type" which is used internal to decide about the marker color or layer. 
+
+There are a few modifications that need to be made with the standard [leaflet install](http://cdn.leafletjs.com/leaflet/v1.2.0/leaflet.zip):
+1. Place our "index.html" file in the root of the leaflet directory
+2. Point the service towards the same directory with the "geojson-path" parameter to generate the dynamic json file that "index.html" reads
+3. Copy the images/marker-icon-red.png file into the leaflet image directory
+
+For usage information see:
+`
+NAME:
+   gpsMapper-service
+
+USAGE:
+   gpsMapper [global options] command [command options] [arguments...]
+
+VERSION:
+   1.0
+
+COMMANDS:
+     help, h  Shows a list of commands or help for one command
+
+GLOBAL OPTIONS:
+   --framework-server value  OpenChirp framework server's URI (default: "http://localhost:7000") [$FRAMEWORK_SERVER]
+   --mqtt-server value       MQTT server's URI (e.g. scheme://host:port where scheme is tcp or tls) (default: "tls://localhost:1883") [$MQTT_SERVER]
+   --service-id value        OpenChirp service id [$SERVICE_ID]
+   --service-token value     OpenChirp service token [$SERVICE_TOKEN]
+   --log-level value         debug=5, info=4, warning=3, error=2, fatal=1, panic=0 (default: 4) [$LOG_LEVEL]
+   --geojson-path value      Path to geojson file for leaflet (default: "oc-geojason.js") [$GEOJSON_PATH]
+   --help, -h                show help
+   --version, -v             print the version
+
+COPYRIGHT:
+   See https://github.com/openchirp/example-service for copyright information
+
+
+`
