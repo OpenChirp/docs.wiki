@@ -19,7 +19,7 @@
   * Time Series Storage
   * Event Trigger
   * [LoRaWAN Gateway](LoRaWANGatewayService)
-  * [GPS Mapper](GPSMapperService)
+  * [GPS Mapper](GPS-Mapper-Service)
   * [Custom Service](ServicesDevelopment)
 * [REST API](REST-Interface)
   * [REST API docs](https://openchirp.github.io/api_doc/)
