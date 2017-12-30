@@ -28,6 +28,7 @@ There are a few modifications that need to be made with the standard [leaflet in
 3. Copy the images/marker-icon-red.png file into the leaflet image directory
 
 For usage information see:
+
 `
 NAME:
    gpsMapper-service
@@ -53,6 +54,5 @@ GLOBAL OPTIONS:
 
 COPYRIGHT:
    See https://github.com/openchirp/example-service for copyright information
-
 
 `
