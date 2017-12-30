@@ -33,6 +33,12 @@ The GPS Mapper Service allows your transducer to show up on the OpenChirp public
 
 The [GPS Mapper Service](https://github.com/OpenChirp/gpsmapper-service) is built using the OpenChirp golang framework.  The service subscribes to the latitude, longitude and gps transducers of any device added and generates a static website that uses [Leaflet](http://leafletjs.com)'s map interface.  Every 10 seconds it generates a file called "oc-geojson.js" that is read by our "index.html" file.  The framework keeps a local copy of all coordinates and names in a file called "gpsDB.dat" that is loaded upon restart and updated every time a static map is generated. 
 
+The framework also serves dynamic content:
+* http://openchirp.io:9000/map/owner/OWNER_ID
+* http://openchirp.io:9000/map/devices/DEVICE_ID
+* http://openchirp.io:9000/map/public/all
+
+
 When configuring the service make sure to add a Device configuration for "Marker Type" which is used internal to decide about the marker color or layer. 
 
 There are a few modifications that need to be made with the standard [leaflet install](http://cdn.leafletjs.com/leaflet/v1.2.0/leaflet.zip):
