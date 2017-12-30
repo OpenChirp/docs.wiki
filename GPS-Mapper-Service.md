@@ -29,8 +29,7 @@ There are a few modifications that need to be made with the standard [leaflet in
 
 For usage information see:
 
-`
-NAME:
+`NAME:
    gpsMapper-service
 
 USAGE:
@@ -53,6 +52,4 @@ GLOBAL OPTIONS:
    --version, -v             print the version
 
 COPYRIGHT:
-   See https://github.com/openchirp/example-service for copyright information
-
-`
+   See https://github.com/openchirp/example-service for copyright information`
