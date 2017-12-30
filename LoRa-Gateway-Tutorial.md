@@ -7,3 +7,7 @@ We have successfully tested and integrated the following gateways with OpenChirp
 * [RAK831](RAK831) used with RPI3
 * [RHF0M301](RHF0M301) used with RPI3
 * [Multitech Conduit](Multitech-Conduit) has its own embedded Linux board
+
+## Quick Services to Add
+
+* [GPS Mapper](https://github.com/OpenChirp/docs/wiki/GPS-Mapper-Service) to put your gateway and devices on the map
