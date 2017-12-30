@@ -29,11 +29,11 @@ There are a few modifications that need to be made with the standard [leaflet in
 
 For usage information see:
 
-`NAME:
-   gpsMapper-service
-
-USAGE:
-   gpsMapper [global options] command [command options] [arguments...]
+   NAME:
+      gpsMapper-service
+   
+   USAGE:
+      gpsMapper [global options] command [command options] [arguments...]
 
 VERSION:
    1.0
