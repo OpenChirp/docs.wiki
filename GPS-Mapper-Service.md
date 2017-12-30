@@ -57,7 +57,7 @@ For usage information see:
 ```
 NAME:
    gpsMapper-service
-   
+
 USAGE:
    gpsMapper [global options] command [command options] [arguments...]
 
@@ -68,15 +68,18 @@ COMMANDS:
      help, h  Shows a list of commands or help for one command
 
 GLOBAL OPTIONS:
-   --framework-server value  OpenChirp framework server's URI (default: "http://localhost:7000") [$FRAMEWORK_SERVER]
-   --mqtt-server value       MQTT server's URI (e.g. scheme://host:port where scheme is tcp or tls) (default: "tls://localhost:1883") [$MQTT_SERVER]
-   --service-id value        OpenChirp service id [$SERVICE_ID]
-   --service-token value     OpenChirp service token [$SERVICE_TOKEN]
-   --log-level value         debug=5, info=4, warning=3, error=2, fatal=1, panic=0 (default: 4) [$LOG_LEVEL]
-   --geojson-path value      Path to geojson file for leaflet (default: "oc-geojason.js") [$GEOJSON_PATH]
-   --help, -h                show help
-   --version, -v             print the version
+   --framework-server value    OpenChirp framework server's URI (default: "http://localhost:7000") [$FRAMEWORK_SERVER]
+   --mqtt-server value         MQTT server's URI (e.g. scheme://host:port where scheme is tcp or tls) (default: "tls://localhost:1883") [$MQTT_SERVER]
+   --service-id value          OpenChirp service id [$SERVICE_ID]
+   --service-token value       OpenChirp service token [$SERVICE_TOKEN]
+   --log-level value           debug=5, info=4, warning=3, error=2, fatal=1, panic=0 (default: 4) [$LOG_LEVEL]
+   --geojson-path value        Path to geojson file for leaflet (default: "oc-geojason.js") [$GEOJSON_PATH]
+   --http-port value           Port for serving dynamic content (default: 9000) [$HTTP_PORT]
+   --static-update-rate value  Interval in seconds for static content update (default: 30) [$STATIC_UPDATE_RATE]
+   --help, -h                  show help
+   --version, -v               print the version
 
 COPYRIGHT:
    See https://github.com/openchirp/example-service for copyright information
+
 ```
