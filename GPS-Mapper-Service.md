@@ -27,6 +27,12 @@ There are a few modifications that need to be made with the standard [leaflet in
 2. Point the service towards the same directory with the "geojson-path" parameter to generate the dynamic json file that "index.html" reads
 3. Copy the images/marker-icon-red.png file into the leaflet image directory
 
+Building in your go source dir:
+```
+> go get ../.
+> go build
+```
+
 For usage information see:
 
 ```
