@@ -29,11 +29,12 @@ There are a few modifications that need to be made with the standard [leaflet in
 
 For usage information see:
 
-   NAME:
-      gpsMapper-service
+```
+NAME:
+   gpsMapper-service
    
-   USAGE:
-      gpsMapper [global options] command [command options] [arguments...]
+USAGE:
+   gpsMapper [global options] command [command options] [arguments...]
 
 VERSION:
    1.0
@@ -52,4 +53,5 @@ GLOBAL OPTIONS:
    --version, -v             print the version
 
 COPYRIGHT:
-   See https://github.com/openchirp/example-service for copyright information`
+   See https://github.com/openchirp/example-service for copyright information
+```
