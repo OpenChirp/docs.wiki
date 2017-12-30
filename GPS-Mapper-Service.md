@@ -45,7 +45,7 @@ There are a few modifications that need to be made with the standard [leaflet in
 1. Place our "index.html" file in the root of the leaflet directory
 2. Point the service towards the same directory with the "geojson-path" parameter to generate the dynamic json file that "index.html" reads
 3. Copy the images/marker-icon-red.png file into the leaflet image directory
-4. header.txt and footer.txt are used as the head and tail of the dynamic web page.  They are loaded into memory at startup
+4. "header.txt" and "footer.txt" are used as the head and tail of the dynamic web page.  They are loaded into memory at startup
 
 Building in your go source dir:
 ```
