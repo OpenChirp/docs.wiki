@@ -84,3 +84,17 @@ COPYRIGHT:
    See https://github.com/openchirp/example-service for copyright information
 
 ```
+
+
+Example environmental variables (actual service id and token *'d out):
+```
+
+export FRAMEWORK_SERVER="http://openchirp.andrew.cmu.edu:7000"
+export MQTT_SERVER="tls://openchirp.andrew.cmu.edu:1883"
+export SERVICE_ID="5a43c0ffa099b429528*****"
+export SERVICE_TOKEN="bjgfU1dPytBB8jQRXHT5l0Nrxy*****"
+export GEOJSON_PATH="./leaflet/oc-geojson.js"
+export HTTP_PORT="9000"
+export STATIC_UPDATE_RATE="10"
+
+```
