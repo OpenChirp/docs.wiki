@@ -6,7 +6,7 @@ The GPS Mapper Service allows your transducer to show up on the OpenChirp public
 
 1. Go to your device and click on the _Services_ tab
 2. Click _Link Service_ and scroll down to _GPS Mapper_
-3. The configuration will ask you for the **Marker Type**.  This is used to set the color and layer for your device.  Currently we only support the name `gateway` or strings with `gw` included for gateway devices or any other name for a transducer.  You can also leave the field blank, but the name you enter will be the prefix to your transducer's name in the popup on the map. 
+3. The configuration will ask you for the _Marker Type_.  This is used to set the color and layer for your device.  Currently we only support the name `gateway` or strings with `gw` included for gateway devices or any other name for a transducer.  You can also leave the field blank, but the name you enter will be the prefix to your transducer's name in the popup on the map. 
 4. Now click on the _Transducer_ tab and add a `latitude` and `longitude` transducers.  The units don't matter, but we often use `gps`.  Make sure to select _Actuable_ if you want to use a command to manually set the location.  You can use _latitude_ / _longitude_ **OR** _gps_. If you use both, the last one updated will be reflected on the map.
 
 ![Map Transducers](https://github.com/OpenChirp/docs/blob/master/map/map-trans.png)
