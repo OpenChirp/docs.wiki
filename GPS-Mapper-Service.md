@@ -1,4 +1,4 @@
-The GPS Mapper Service allows your transducer to show up on the OpenChirp public map. You can add the GPS Mapping service to any device and it will monitor the _latitude_, _longitude_ and/or _gps_ transducers for your device and update its position accordingly.  You can click anywhere on the map to pull up a GPS coordinate.
+The GPS Mapper Service allows your transducer to show up on the OpenChirp public map. You can add the GPS Mapping service to any device and it will monitor the 'latitude', 'longitude' and/or 'gps' transducers for your device and update its position accordingly.  You can click anywhere on the map to pull up a GPS coordinate.
 
 ![Map Demo](https://github.com/OpenChirp/docs/blob/master/map/map-demo.png)
 
