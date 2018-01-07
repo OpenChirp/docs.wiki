@@ -22,6 +22,7 @@ OpenChirp solves a few key problems in how people use LP-WANs:
 5. It allows users to securely connect their own gateways to help grow the network
 6. It provides a single cohesive representation for multiple field-bus and LPWAN interfaces
 
+<img src="https://github.com/OpenChirp/docs/blob/master/oc-overview.png?raw=true" align="top" height="400" >
 
 ## How Does OpenChirp Accomplish Its Goals?
 
@@ -53,7 +54,6 @@ Post on our Forum: http://community.openchirp.io
 
 
 ## OpenChirp Architecture
-<img src="https://github.com/OpenChirp/docs/blob/master/oc-overview.png?raw=true" align="top" height="400" >
 
 The OpenChirp Architecture is split into two main components: a control plane and a data plane. The control plane is exposed through a REST interface and is used to create devices, define their properties, and to manage who or what has access to them.  The data plane uses MQTT to allow access to real-time data streams using a publish subscriber model. Each device created by the control plane has a corresponding MQTT end-point.  The system currently uses OAuth 2 with Google's authorization server. Access Control Lists (ACLs) are uniform across the REST and MQTT frameworks using a common database.  All meta-data is stored using MongoDB and time series data is currently using InfluxDB. For LoRa support, we are leveraging the excellent Open Source [LoRaServer](https://github.com/brocaar/loraserver) developed by Broocar.
 
