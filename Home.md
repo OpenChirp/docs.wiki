@@ -30,7 +30,7 @@ OpenChirp accomplishes the above goals by providing an infrastructure that sits 
 
 ## Who does OpenChirp target and is it actually open-source?
 
-OpenChirp targets University Researchers, but we hope it can be used by anyone.  We host an instance of OpenChirp and openchirp.io for people that want to explore while also helping expand our network.  However, the entire stack including web portal, services, back-end and client software is open-source.  This means it is totally possible to run your own entirely private instance of Open-Chirp (we are still working on a docker container and documentation).  We eventually want to add federation capabilities for those that want to host their own private instances and still contribute network coverage.
+OpenChirp targets University Researchers, but we hope it can be used by anyone.  We host an instance of OpenChirp at openchirp.io for people that want to explore while also helping expand our network.  However, the entire stack including web portal, services, back-end and client software is open-source.  This means it is totally possible to run your own entirely private instance of Open-Chirp (we are still working on a docker container and documentation).  We eventually want to add federation capabilities for those that want to host their own private instances and still contribute network coverage.
 
 ## Quick Links
 * [REST API](https://openchirp.github.io/api_doc/) Documentation
