@@ -35,7 +35,7 @@ The [GPS Mapper Service](https://github.com/OpenChirp/gpsmapper-service) is buil
 
 The framework also serves dynamic content:
 * http://openchirp.io:9000/map/owner/OWNER_ID
-* http://openchirp.io:9000/map/devices/DEVICE_ID
+* http://openchirp.io:9000/map/device/DEVICE_ID
 * http://openchirp.io:9000/map/public/all
 
 
