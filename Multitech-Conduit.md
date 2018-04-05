@@ -120,7 +120,7 @@ lora-gateway-bridge 2.1.5-23-gdc983b1
 
 Configure the gateway bridge service by modifying `/etc/default/lora-gateway-bridge`.
 Please set the following parameters as indicated:
-* `MQTT_SERVER`="tls://openchirp.andrew.cmu.edu:1883"
+* `MQTT_SERVER`="tls://mqtt.openchirp.io:1883"
 * `MQTT_PREFIX`="<your_openchirp_device_endpoint> available on the OC website for your device"
 * `MQTT_USERNAME`="<your_openchirp_device_id> which is the last 24 digits, number part, of the endpoint"
 * `MQTT_PASSWORD`="<your_openchirp_device_generated_token>"
