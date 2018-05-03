@@ -1,0 +1,32 @@
+## Install Databases
+1. Mongo DB - https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
+2. InfluxDB - https://docs.influxdata.com/influxdb/v1.5/introduction/installation/
+3. Redis - sudo apt-get -y install redis-server
+
+## Install and setup mosquitto(for MQTT)
+1.  https://mosquitto.org/download/
+2. Mosquito Auth Plugin
+https://github.com/jpmens/mosquitto-auth-plug
+
+## Clone Openchirp repos
+1. Website : https://github.com/OpenChirp/website
+2. REST : https://github.com/OpenChirp/openchirp_rest
+3. Storage Service: https://github.com/OpenChirp/mqtt_influx_storage_service
+4. Mapper Service : https://github.com/OpenChirp/gpsmapper-service
+5. Grafana Dashboard : https://github.com/OpenChirp/grafana_dashboards
+
+
+## Config and Startup
+### REST
+
+``$ npm install  // This will download all the javascript dependencies in package.json ``
+
+`` $ npm start    // Starts node.js with default settings in config/development.json and default port is 10010 ``
+
+### Website
+### MQTT Influx Storage Service
+### Grafana
+
+## Configuring Google Oauth
+1. Create a google oauth client ID for your website [here](https://developers.google.com/identity/sign-in/web/sign-in#before_you_begin). Click on the Configure Project button.  This will generate an oauth client id. 
+2. Update REST config and website config with the generated oauth client ID. 
