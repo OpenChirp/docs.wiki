@@ -7,7 +7,24 @@
 1.  https://mosquitto.org/download/
 2. Mosquito Auth Plugin
 https://github.com/jpmens/mosquitto-auth-plug
+2.1 Download and Install Mongo C Driver
+2.2 Download Mosquitto Source code
+2.3 Update config.mk ( Set yes for files and mongo backend and update SSL and mosquitto source code path)
+2.4 Compile plugin 
+2.5 Update mosquitto configuration as follows:
+`
+# Path 
+auth_plugin /etc/mosquitto/auth-plug.so 
+auth_opt_backends files,mongo
 
+#The mongodb:27017 maps to docker service mongodb defined in docker compose
+auth_opt_mongo_uri mongodb://mongodb:27017
+auth_opt_mongo_database openchirp
+auth_opt_mongo_user_coll thingcredentials
+
+auth_opt_password_file /etc/mosquitto/passwords
+auth_opt_acl_file /etc/mosquitto/acls
+`
 ## Clone Openchirp repos
 1. Website : https://github.com/OpenChirp/website
 2. REST : https://github.com/OpenChirp/openchirp_rest
@@ -28,5 +45,7 @@ https://github.com/jpmens/mosquitto-auth-plug
 ### Grafana
 
 ## Configuring Google Oauth
+
 1. Create a google oauth client ID for your website [here](https://developers.google.com/identity/sign-in/web/sign-in#before_you_begin). Click on the Configure Project button.  This will generate an oauth client id. 
 2. Update REST config and website config with the generated oauth client ID. 
+3. https://console.developers.google.com
