@@ -14,8 +14,8 @@ https://github.com/jpmens/mosquitto-auth-plug
 2.5 Update mosquitto configuration as follows:
 
 #Path to auth plugin compiled above
-`auth_plugin /etc/mosquitto/auth-plug.so`
-`auth_opt_backends files,mongo`
+> `auth_plugin /etc/mosquitto/auth-plug.so`
+> `auth_opt_backends files,mongo`
 `auth_opt_mongo_uri mongodb://localhost:27017` #Hostname and port of mongodb
 `auth_opt_mongo_database openchirp` #Database should be set to "openchirp" as it is shared by rest server and mosquitto
 `auth_opt_mongo_user_coll thingcredentials` #Table name should be set to "thingcredentials" as it is shared by rest server and mosquitto
