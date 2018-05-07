@@ -18,10 +18,11 @@ https://github.com/jpmens/mosquitto-auth-plug
 #Path to auth plugin compiled above
 auth_plugin /etc/mosquitto/auth-plug.so
 auth_opt_backends files,mongo
-#Hostname and port of mongodb 
+# Mosquitto and Node.js share the same mongo database, so use the host and port of mongodb configured for rest
 auth_opt_mongo_uri mongodb://localhost:27017` 
 #Database should be set to "openchirp" as it is shared by rest server and mosquitto
 auth_opt_mongo_database openchirp` 
+ #Table name should be set to "thingcredentials" as it is shared by rest server and mosquitto
 auth_opt_mongo_user_coll thingcredentials
 auth_opt_password_file /etc/mosquitto/passwords
 auth_opt_acl_file /etc/mosquitto/acls
