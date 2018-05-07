@@ -13,7 +13,7 @@ https://github.com/jpmens/mosquitto-auth-plug
 2.4 Compile plugin 
 2.5 Update mosquitto configuration as follows:
 `
-# Path 
+#Path to auth plugin compiled above
 auth_plugin /etc/mosquitto/auth-plug.so 
 auth_opt_backends files,mongo
 
@@ -23,8 +23,7 @@ auth_opt_mongo_database openchirp
 auth_opt_mongo_user_coll thingcredentials
 
 auth_opt_password_file /etc/mosquitto/passwords
-auth_opt_acl_file /etc/mosquitto/acls
-`
+auth_opt_acl_file /etc/mosquitto/acls `
 ## Clone Openchirp repos
 1. Website : https://github.com/OpenChirp/website
 2. REST : https://github.com/OpenChirp/openchirp_rest
