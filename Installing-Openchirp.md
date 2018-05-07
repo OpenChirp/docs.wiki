@@ -7,11 +7,11 @@
 1.  https://mosquitto.org/download/
 2. Mosquito Auth Plugin
 https://github.com/jpmens/mosquitto-auth-plug
-2.1 Download and Install Mongo C Driver
-2.2 Download Mosquitto Source code
-2.3 Update config.mk ( Set yes for files and mongo backend and update SSL and mosquitto source code path)
-2.4 Compile plugin 
-2.5 Update mosquitto configuration as follows:
+* 2.1 Download and Install Mongo C Driver
+* 2.2 Download Mosquitto Source code
+* 2.3 Update config.mk ( Set yes for files and mongo backend and update SSL and mosquitto source code path)
+* 2.4 Compile plugin 
+* 2.5 Update mosquitto configuration as follows:
 
 
 ```
