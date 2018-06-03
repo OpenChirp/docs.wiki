@@ -20,11 +20,11 @@ curl -u ID:TOKEN -G https://api.openchirp.io/apiv1/device/DEVICE_ID
 # JSON Data Request
 
 ```bash
-curl -u ID:TOKEN https://api.openchirp.io/apiv1/device/DEVICE_ID/transducer/TRANSDUCER_ID"
+curl -u ID:TOKEN https://api.openchirp.io/apiv1/device/DEVICE_ID/transducer/TRANSDUCER_ID
 ```
 
 # CSV Data Request
 
 ```bash
-curl -u ID:TOKEN -H "Content-Type: text/csv" https://api.openchirp.io/apiv1/device/DEVICE_ID/transducer/TRANSDUCER_ID"
+curl -u ID:TOKEN -H "Content-Type: text/csv" https://api.openchirp.io/apiv1/device/DEVICE_ID/transducer/TRANSDUCER_ID
 ```
