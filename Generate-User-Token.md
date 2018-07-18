@@ -3,7 +3,7 @@ You can have applications interact with OpenChirp REST or MQTT with the same acc
 as your user. To do this without OAuth, use your **User ID** and generated **User Token**.
 
 Here are some example use cases.
-* Commandline cURL command
+* Commandline cURL
   ```shell
   curl -u USER_ID:USER_TOKEN https://api.openchirp.io/apiv1/device/DEVICE_ID/transducer/TRANSDUCER_NAME
   ```
