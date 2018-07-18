@@ -4,6 +4,7 @@
 * [PubSub Overview](pubsub-overview)
 * [Time Series Data](time-series-database)
 * [Device Tutorial](Devices)
+* [Generate User Token](Generate-User-Token)
 * LoRaWAN Specific
   * [LoRa Device Tutorial](LoRa-Device-Tutorial) 
     * [PyCom LoPy](Pycom-LoPy)
