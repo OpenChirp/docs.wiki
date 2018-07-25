@@ -7,7 +7,7 @@ We have successfully tested and integrated the following gateways with OpenChirp
 * [RAK831](RAK831) used with RPI3
 * [RHF0M301](RHF0M301) used with RPI3
 * [Multitech Conduit](Multitech-Conduit) has its own embedded Linux board
-* [University Humble Bundle](University Humble Bundle) based on the RAK831 board
+* [University Humble Bundle](University-Humble-Bundle) based on the RAK831 board
 
 ## Quick Services to Add
 
