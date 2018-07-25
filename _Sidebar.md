@@ -14,6 +14,7 @@
     * [RAK831](RAK831)
     * [RHF0M301](RHF0M301)
     * [Multitech Conduit](Multitech-Conduit)
+    * [University Humble Bundle](University-Humble-Bundle)
 * [Services](Services)
   * [Byte Translator](ByteTranslator)
   * [Easybits](Easybits)
