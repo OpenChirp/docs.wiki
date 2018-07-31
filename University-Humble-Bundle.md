@@ -44,8 +44,9 @@ Using the OpenChirp.io website, navigate to your previously created OpenChirp De
 You may also want to add the `TimeSeries` service for visualizing debug data over time.
 
 ## Fake GPS coordinates
-
-Edit `/etc/lora-gateway-pf/local_conf.json`
+We can force "fake" GPS coordinates in the case that the Gateway cannot be placed outside.
+ 
+Edit `/opt/oc-lora-gw-pf-dev/configs/local_conf.json`
 
 add fake_GPS options:
 
