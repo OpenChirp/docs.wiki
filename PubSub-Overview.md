@@ -44,12 +44,12 @@ Below is an example of subscribing to a device using the built-in Mosquitto tool
 * user is set to Device ID: 5a19bb88f76abe01c57abfa6
 * password is set to Device Token: 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez
 * subscribing to end all activity on its endpoint: 'openchirp/devices/5a19bb88f76abe01c57abfa6/#'
-* The default server is ```openchirp.andrew.cmu.edu```
+* The default server is ```mqtt.openchirp.io```
 
 Make sure to set the ```-i``` identifier flag to something unique or Mosquitto will silently fail.
 
 ```
-$ mosquitto_sub -v -i monitor2369 -h openchirp.andrew.cmu.edu --cafile /Users/USER_NAME/anaconda/ssl/cacert.pem -u 5a19bb88f76abe01c57abfa6 -P 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez -t 'openchirp/devices/5a19bb88f76abe01c57abfa6/#'
+$ mosquitto_sub -v -i monitor2369 -h mqtt.openchirp.io --cafile /Users/USER_NAME/anaconda/ssl/cacert.pem -u 5a19bb88f76abe01c57abfa6 -P 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez -t 'openchirp/devices/5a19bb88f76abe01c57abfa6/#'
 openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor 10000
 openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor 5000
 openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor 60
@@ -64,11 +64,11 @@ Below is an example of publishing to a device using the built-in Mosquitto tool 
 * user is set to Device ID: 5a19bb88f76abe01c57abfa6
 * password is set to Device Token: 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez
 * setting the 'motor' transducer: 'openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor' to 1000
-* The default server is ```openchirp.andrew.cmu.edu```
+* The default server is ```mqtt.openchirp.io```
 
 
 Make sure to set the ```-i``` identifier flag to something different from your subscriber or Mosquitto will silently fail.
 
 ```
-$ mosquitto_pub -i randomID123 -h openchirp.andrew.cmu.edu --cafile /Users/USER_NAME/anaconda/ssl/cacert.pem -u 5a19bb88f76abe01c57abfa6 -P 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez -t 'openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor' -m 1000
+$ mosquitto_pub -i randomID123 -h mqtt.openchirp.io --cafile /Users/USER_NAME/anaconda/ssl/cacert.pem -u 5a19bb88f76abe01c57abfa6 -P 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez -t 'openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor' -m 1000
 ```
