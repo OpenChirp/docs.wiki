@@ -8,25 +8,39 @@ To begin, you should install:
 1) OpenSSL 
 2) Mosquitto (a common MQTT library).  
 
-You need to make sure to select a CA credential file or path that has the COMODO root certificate.  Comodo is a common SSL provider and is usually included by default in most SSL implementations (OS X, Windows and Linux).  If the certificate is not available, you can download the Comodo root certificate off of their website. In most Unix environments, you need to provide the path to your ssl certificates which is often here:
+You need to make sure to select a CA credential file or path that has the IdentTrust - TrustID X3 root certificate. IdentTrust is a common SSL provider and is usually included by default in most SSL CA certs libraries (OS X, Windows and Linux).  If the certificate is not available, you can download the TrustID X3 root certificate from their website using the below instructions.
 
+## Standard GNU/Linux Environment
+In most Unix environments, you need to provide the path to your ssl certificates which is often `/etc/ssl/certs`.
+
+Include the following in you mosquitto_sub command arguments list.
 ```
 --capath /etc/ssl/certs
 ```
 
-In OS X, for many clients like Mosquitto, we found that you need to point directly to the CA file.  You can find the path by running:
-
+## OSX Environment
+In OS X, for many clients like Mosquitto, we found that you need to point directly to the CA file. You can find the path by running:
 ```
 $ openssl version -d
 OPENSSLDIR: "/Users/USER_NAME/anaconda/ssl"
 ```
-
-With mosquitto, you can point to the cafile directly using this command line parameter:
+With mosquitto, you can point to the cafile directly by using this command line parameter:
 
 ```
 --cafile /Users/USER_NAME/anaconda/ssl/cacert.pem
 ```
 
+## Other Environemnt
+Although we use Let's Encrypt to issue certificates for our services, Let's Encrypt's own root certificate authority, `ISRG Root X1`, is still quite new and not commonly trusted.
+To get around this issue, Let's Encrypt's intermediate has be graciously cross-signed by IdentTrust's root certificate authority `DST Root CA X3`, which is commonly trusted by clients.
+
+What this means for you is that you need to provide the IdentTrust's root CA cert for verification.
+To obtain the `DST Root CA X3` cert, issue the following commands:
+```bash
+wget https://www.identrust.com/node/935 -O trustidrootx3_chain.p7b
+openssl pkcs7 -inform DER -in trustidrootx3_chain.p7b -print_certs -outform PEM -out trustidrootx3_chain.pem
+```
+You can then use the resulting `trustidrootx3_chain.pem` as the `--cafile` agrument.
 
 # Observe Endpoint
 
