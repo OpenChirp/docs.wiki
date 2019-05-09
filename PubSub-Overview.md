@@ -44,30 +44,30 @@ You can then use the resulting `trustidrootx3_chain.pem` as the `--cafile` agrum
 
 # Observe Endpoint
 
-Any device you create will be given an MQTT endpoint that can be found on the properties page of the web portal. The endpoint will be /openchirp/devices/TRANSDUCER_ID. You can generate a device token if you go to the Security tab.  For a user ID and token, go to the "My Profile" page.  Your user ID may not be your email address, so please double check on the web portal.
+Any device you create will be given an MQTT endpoint that can be found on the properties page of the web portal. The endpoint will be /openchirp/device/TRANSDUCER_ID. You can generate a device token if you go to the Security tab.  For a user ID and token, go to the "My Profile" page.  Your user ID may not be your email address, so please double check on the web portal.
 
 ![MQTT Endpoint](https://github.com/OpenChirp/docs/blob/master/device-tutorial/mqtt.png)
 
 # Transducer Prefix
 
-Within your endpoint, we have the convention of placing transducers in the ```/openchirp/devices/TRANSDUCER_ID/transducer``` directory.  This is where services like the Time-series Data Store looks for new data.  
+Within your endpoint, we have the convention of placing transducers in the ```/openchirp/device/TRANSDUCER_ID/transducer``` directory.  This is where services like the Time-series Data Store looks for new data.  
 
 # Subscribe Example
 
 Below is an example of subscribing to a device using the built-in Mosquitto tool with the following attributes:
 * user is set to Device ID: 5a19bb88f76abe01c57abfa6
 * password is set to Device Token: 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez
-* subscribing to end all activity on its endpoint: 'openchirp/devices/5a19bb88f76abe01c57abfa6/#'
+* subscribing to end all activity on its endpoint: 'openchirp/device/5a19bb88f76abe01c57abfa6/#'
 * The default server is ```mqtt.openchirp.io```
 
 Make sure to set the ```-i``` identifier flag to something unique or Mosquitto will silently fail.
 
 ```
-$ mosquitto_sub -v -i monitor2369 -h mqtt.openchirp.io --cafile /Users/USER_NAME/anaconda/ssl/cacert.pem -u 5a19bb88f76abe01c57abfa6 -P 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez -t 'openchirp/devices/5a19bb88f76abe01c57abfa6/#'
-openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor 10000
-openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor 5000
-openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor 60
-openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor 5000
+$ mosquitto_sub -v -i monitor2369 -h mqtt.openchirp.io --cafile /Users/USER_NAME/anaconda/ssl/cacert.pem -u 5a19bb88f76abe01c57abfa6 -P 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez -t 'openchirp/device/5a19bb88f76abe01c57abfa6/#'
+openchirp/device/5a19bb88f76abe01c57abfa6/transducer/motor 10000
+openchirp/device/5a19bb88f76abe01c57abfa6/transducer/motor 5000
+openchirp/device/5a19bb88f76abe01c57abfa6/transducer/motor 60
+openchirp/device/5a19bb88f76abe01c57abfa6/transducer/motor 5000
 ```
 
 You should see values update using the "Command" buttons online or if you publish values manually as shown below.
@@ -77,12 +77,12 @@ You should see values update using the "Command" buttons online or if you publis
 Below is an example of publishing to a device using the built-in Mosquitto tool with the following attributes:
 * user is set to Device ID: 5a19bb88f76abe01c57abfa6
 * password is set to Device Token: 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez
-* setting the 'motor' transducer: 'openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor' to 1000
+* setting the 'motor' transducer: 'openchirp/device/5a19bb88f76abe01c57abfa6/transducer/motor' to 1000
 * The default server is ```mqtt.openchirp.io```
 
 
 Make sure to set the ```-i``` identifier flag to something different from your subscriber or Mosquitto will silently fail.
 
 ```
-$ mosquitto_pub -i randomID123 -h mqtt.openchirp.io --cafile /Users/USER_NAME/anaconda/ssl/cacert.pem -u 5a19bb88f76abe01c57abfa6 -P 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez -t 'openchirp/devices/5a19bb88f76abe01c57abfa6/transducer/motor' -m 1000
+$ mosquitto_pub -i randomID123 -h mqtt.openchirp.io --cafile /Users/USER_NAME/anaconda/ssl/cacert.pem -u 5a19bb88f76abe01c57abfa6 -P 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez -t 'openchirp/device/5a19bb88f76abe01c57abfa6/transducer/motor' -m 1000
 ```
