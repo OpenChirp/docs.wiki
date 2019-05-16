@@ -48,9 +48,25 @@ Any device you create will be given an MQTT endpoint that can be found on the pr
 
 ![MQTT Endpoint](https://github.com/OpenChirp/docs/blob/master/device-tutorial/mqtt.png)
 
-# Transducer Prefix
+# Endpoint Hierarchy
 
-Within your endpoint, we have the convention of placing transducers in the ```/openchirp/device/TRANSDUCER_ID/transducer``` directory.  This is where services like the Time-series Data Store looks for new data.  
+Topic names that occur immediately following your endpoint are considered
+transducers. Transducers are visible from the web interface and can
+be recorded by the time series service.
+For example `/openchirp/device/DEVICE_ID/jetpack_thrust` represents the
+`jetpack_thrust` transducer, which corresponds to the `jetpack_thrust` transducer
+on the website.
+
+Any topic that is nested deeper than the first level of your endpoint is
+considered a hidden topic.
+For example `/openchirp/device/DEVICE_ID/metric/jetpack_temp_degc` represents
+a hidden topic `jetpack_temp_degc` because it is under the subpath `metric`.
+We may then use the Math-Evaluate service to pickup this value, convert it
+to degrees F, and republish it to the real transducer
+`/openchirp/device/DEVICE_ID/jetpack_temp`.
+This can be useful as a scratch space for values to be converted,
+as in this example, or as a place where excess data is published that should
+not be logged.  
 
 # Subscribe Example
 
