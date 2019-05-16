@@ -6,6 +6,7 @@ The MQTT server has TLS enabled so that all traffic is encrypted.
 There are two ways to connect to the broker:
 1) as a user with a user token
 2) as a device with a device token.
+
 A user has the same read and write access in MQTT as the same user account would have in the web portal or REST.  A device has scoped write access to just the device's end point. This is useful for programs that produce data for a single device. For gateways that produce data for many devices, it might be easier to use the user credentials.
 
 To begin, you should install:
