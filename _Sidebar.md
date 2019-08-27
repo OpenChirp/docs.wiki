@@ -23,6 +23,7 @@
   * [LoRaWAN Gateway](LoRaWANGatewayService)
   * [GPS Mapper](GPS-Mapper-Service)
   * [Custom Service](ServicesDevelopment)
+  * [Openchirp Packages](Openchirp-Packages)
 * [REST API](REST-Interface)
   * [REST API docs](https://openchirp.github.io/api_doc/)
   * [Location Tree](Location-Tree)
