@@ -79,7 +79,7 @@ Below is an example of subscribing to a device using the built-in Mosquitto tool
 * user is set to Device ID: 5a19bb88f76abe01c57abfa6
 * password is set to Device Token: 0U3dAX3SBrSTc99yNLgeFF0AALq1Rez
 * subscribing to end all activity on its endpoint: 'openchirp/device/5a19bb88f76abe01c57abfa6/#'
-* The default server is ```mqtt.openchirp.io```
+* The default server is ```mqtt.openchirp.io``` on port ```8883```
 
 Make sure to set the ```-i``` identifier flag to something unique or Mosquitto will silently fail.
 
