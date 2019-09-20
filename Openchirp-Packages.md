@@ -5,7 +5,7 @@
 
 Name                | Version          | URL
 ---                 | ---              | ---
-oc-lora-gw-pf-dev   | v0.05-dev        | https://github.com/OpenChirp/oc_lora_gw_pf_dev/releases
+oc-lora-gw-pf-dev   | v0.06            | https://github.com/OpenChirp/oc_lora_gw_pf_dev/releases
 oc-lora-gw-bridge   | v2.1.5-23        | [**TODO**](https://github.com/ABalanuta/oc-lora-gw-bridge/releases)
 oc-ntp              | v0.19            | https://github.com/ABalanuta/oc_ntp/releases
 oc-vpn              | v0.15-dev        | https://github.com/OpenChirp/oc_vpn/releases
