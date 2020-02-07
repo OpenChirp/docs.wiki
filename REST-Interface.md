@@ -11,5 +11,9 @@ Port: 7000
 Example cURL call:
 
 ```
-curl -u ID:TOKEN -G "http://openchirp.andrew.cmu.edu:7000/api/device/DEVICE_ID/transducer/TRANSDUCER_ID"
+curl --user <UserName>:<Token> -G "https://api.openchirp.io/apiv1/device/<DeviceID>/transducer/<TransducerName>"
+```
+
+```
+curl --user <UserName>:<Token> -G "https://api.openchirp.io/apiv1/device/<DeviceID>/transducer/<TransducerName>" --data-urlencode "timeseries" --data-urlencode "stime=now() - 1w"
 ```
