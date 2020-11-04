@@ -6,7 +6,7 @@
 Name                | Version          | URL
 ---                 | ---              | ---
 oc-lora-gw-pf-dev   | v0.06            | https://github.com/OpenChirp/oc_lora_gw_pf_dev/releases
-oc-lora-gw-bridge   | v2.1.5-23        | [**TODO**](https://github.com/ABalanuta/oc-lora-gw-bridge/releases) [current](https://github.com/OpenChirp/lora-gateway-bridge/releases)
+chirpstack-gateway-bridge   | v3.9.2+        | https://artifacts.chirpstack.io/downloads/chirpstack-gateway-bridge/chirpstack-gateway-bridge_3.9.2_linux_armv7.deb
 oc-ntp              | v0.19            | https://github.com/ABalanuta/oc_ntp/releases
 oc-vpn              | v0.15-dev        | https://github.com/OpenChirp/oc_vpn/releases
 oc-sd-optimizations | v0.04            | https://github.com/OpenChirp/oc_sd_optimizations/releases
