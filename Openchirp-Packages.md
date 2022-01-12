@@ -1,17 +1,26 @@
 
 # Gateway Packages
 
-## Required:
+## Required Openchirp:
 
 Name                | Version          | URL
 ---                 | ---              | ---
 oc-lora-gw-pf-dev   | v0.07            | https://github.com/OpenChirp/oc_lora_gw_pf_dev/releases
-chirpstack-gateway-bridge   | v3.9.2+        | https://artifacts.chirpstack.io/downloads/chirpstack-gateway-bridge/chirpstack-gateway-bridge_3.13.2_linux_armv7.deb
 oc-ntp              | v0.19            | https://github.com/ABalanuta/oc_ntp/releases
-oc-vpn              | v0.15-dev        | https://github.com/OpenChirp/oc_vpn/releases
+oc-vpn              | v0.16            | https://github.com/OpenChirp/oc_vpn/releases
 oc-sd-optimizations | v0.04            | https://github.com/OpenChirp/oc_sd_optimizations/releases
 
-## Optional:
+## Required Chirpstack:
+Name                | Version          | URL
+---                 | ---              | ---
+chirpstack-gateway-bridge   | v3.9.2+        | https://artifacts.chirpstack.io/downloads/chirpstack-gateway-bridge/chirpstack-gateway-bridge_3.13.2_linux_armv7.deb
+
+## Optional Chirpstack:
+Name                | Version          | URL
+---                 | ---              | ---
+chirpstack-packet-multiplexer   | v3.1.0+        | https://artifacts.chirpstack.io/downloads/chirpstack-packet-multiplexer/chirpstack-packet-multiplexer_3.1.0_linux_armv7.deb
+
+## Optional Openchirp:
 
 Name                | Version          | URL
 ---                 | ---              | ---
