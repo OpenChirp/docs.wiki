@@ -1,3 +1,56 @@
+# Required Updates
+
+## EEPROM and BootLoader
+
+`sudo rpi-eeprom-update`
+
+## Modules
+
+### Disable Bluetooth
+```
+sudo nano /boot/config.txt
+
+dtoverlay=disable-bt
+
+sudo systemctl disable bluetooth
+sudo systemctl disable bluealsa.service
+sudo systemctl disable hciuart
+sudo systemctl disable triggerhappy.service
+
+sudo apt-get purge bluez -y
+sudo apt-get autoremove -y
+sudo apt autoremove
+
+sudo reboot
+```
+
+
+### SPI, I2C and others
+
+```
+sudo raspi-config nonint do_serial 1
+sudo raspi-config nonint do_memory_split 16
+sudo raspi-config nonint do_spi 0
+sudo raspi-config nonint do_wifi_country US
+sudo raspi-config nonint do_hostname <name>
+```
+
+### POE-FAN
+```
+$ sudo nano /boot/config.txt
+# PoE Hat Fan Speed Control
+dtoverlay=rpi-poe
+dtparam=poe_fan_temp0=57000
+dtparam=poe_fan_temp1=60000
+dtparam=poe_fan_temp2=63000
+dtparam=poe_fan_temp3=66000
+
+or 
+dtoverlay=gpio-fan,gpiopin=14,temp=75000
+
+```
+
+
 
 # Gateway Packages
 
