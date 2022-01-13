@@ -28,12 +28,19 @@ sudo reboot
 ### SPI, I2C and others
 
 ```
-sudo raspi-config nonint do_serial 0    #enable UART
 sudo raspi-config nonint do_memory_split 16
 sudo raspi-config nonint do_spi 0
 sudo raspi-config nonint do_wifi_country US
 sudo raspi-config nonint do_hostname <name>
 ```
+
+### UART/GPS
+```
+sudo raspi-config nonint do_serial 0    #enable UART
+sudo raspi-config #3 Interface -> P6 Serial -> No -> Yes
+
+```
+
 
 ### POE-FAN
 ```
