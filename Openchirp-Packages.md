@@ -64,10 +64,10 @@ dtoverlay=gpio-fan,gpiopin=14,temp=75000
 
 Name                | Version          | URL
 ---                 | ---              | ---
-oc-lora-gw-pf-dev   | v0.07            | https://github.com/OpenChirp/oc_lora_gw_pf_dev/releases
-oc-ntp              | v0.19            | https://github.com/ABalanuta/oc_ntp/releases
-oc-vpn              | v0.16            | https://github.com/OpenChirp/oc_vpn/releases
-oc-sd-optimizations | v0.04            | https://github.com/OpenChirp/oc_sd_optimizations/releases
+oc-lora-gw-pf-dev   | v0.07            | https://github.com/OpenChirp/oc_lora_gw_pf_dev
+oc-ntp              | v0.19            | https://github.com/ABalanuta/oc_ntp
+oc-vpn              | v0.16            | https://github.com/OpenChirp/oc_vpn
+oc-sd-optimizations | v0.04            | https://github.com/OpenChirp/oc_sd_optimizations
 
 ## Required Chirpstack:
 Name                | Version          | URL
@@ -83,15 +83,15 @@ chirpstack-packet-multiplexer   | v3.1.0+        | https://artifacts.chirpstack.
 
 Name                | Version          | URL
 ---                 | ---              | ---
-oc-snmp             | v0.02            | https://github.com/ABalanuta/oc_snmp/releases
-oc-ntp-gps          | v0.01            | [**TODO**](https://github.com/ABalanuta/oc_ntp_gps/releases)
+oc-snmp             | v0.02            | https://github.com/ABalanuta/oc_snmp
+oc-ntp-gps          | v0.01            | [**TODO**](https://github.com/ABalanuta/oc_ntp_gps)
 
 
 ## Development:
 
 Name                | Version          | URL
 ---                 | ---              | ---
-oc-opr-logs         | v0.01            | https://github.com/ABalanuta/oc_opr_logs/releases
+oc-opr-logs         | v0.01            | https://github.com/ABalanuta/oc_opr_logs
 
 # Management Server Packages and Docker Containers:
 Name                | Version          | URL
