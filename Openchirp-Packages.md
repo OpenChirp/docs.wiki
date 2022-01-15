@@ -18,7 +18,6 @@ sudo systemctl disable hciuart
 sudo systemctl disable triggerhappy.service
 
 sudo apt-get purge bluez -y
-sudo apt-get autoremove -y
 sudo apt autoremove
 
 sudo reboot
