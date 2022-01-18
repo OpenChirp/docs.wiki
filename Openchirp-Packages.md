@@ -66,7 +66,7 @@ Name                | Version          | URL
 ---                 | ---              | ---
 oc-lora-gw-pf-dev   | v0.07            | https://github.com/OpenChirp/oc_lora_gw_pf_dev
 oc-ntp              | v0.19            | https://github.com/ABalanuta/oc_ntp
-oc-vpn              | v0.16            | https://github.com/OpenChirp/oc_vpn
+oc-vpn              | v0.17            | https://github.com/OpenChirp/oc_vpn
 oc-sd-optimizations | v0.04            | https://github.com/OpenChirp/oc_sd_optimizations
 
 ## Required Chirpstack:
